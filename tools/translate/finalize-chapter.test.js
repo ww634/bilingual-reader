@@ -368,7 +368,7 @@ test('map and hand-borne practice contexts retain the intended readings',()=>{
  assert.deepEqual(r('他没挨上。','挨'),r('他挨打了。','挨'));
  assert.deepEqual(r('挨近墙边。','挨'),['āi']);
  assert.deepEqual(r('只准走，只扫到这里，一只碗。','只'),['zhǐ','zhǐ','zhī']);
- });
+});
 
 test('blank space and after-meal nap retain their contextual readings',()=>{
  const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
@@ -615,4 +615,51 @@ test('departure packing retains ties, rolling and sewn repair readings',()=>{
  assert.deepEqual(r('卷在袋旁，一卷书。','卷'),['juǎn','juàn']);
  assert.deepEqual(r('新缝过，门缝。','缝'),['féng','fèng']);
  assert.deepEqual(r('拾起散绳，出门散步。','散'),['sǎn','sàn']);
+});
+
+test('clinic follow-up keeps limits, heaviness and returned notes distinct',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('放得很直，转得很小，走得顺，答得快了些，说得像什么，得到回答。','得'),['de','de','de','de','de','dé']);
+ assert.deepEqual(r('卷过膝头，一卷书。','卷'),['juǎn','juàn']);
+ assert.deepEqual(r('只听那句，只弯到，只做不疼，只留给受伤，只低头去拣，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('木托多重，重新。','重'),['zhòng','chóng']);
+ assert.deepEqual(r('将纸还回，还在。','还'),['huán','hái']);
+});
+
+test('supported grip practice retains repeats, restriction and obligation',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只到木边，只叫他走到，只握了，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('抓得太实，想得更明白，看得眼酸，等得久，都得照着，还得借，得到回答。','得'),['de','de','de','de','děi','děi','dé']);
+ assert.deepEqual(r('重走时，重量。','重'),['chóng','zhòng']);
+ assert.deepEqual(r('倒比方才，人跌倒。','倒'),['dào','dǎo']);
+});
+
+test('account review distinguishes rows, repeated checking and obligations',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只在那，只在这里，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('得按他们，得到回答。','得'),['děi','dé']);
+ assert.deepEqual(r('重核，重量。','重'),['chóng','zhòng']);
+ assert.deepEqual(r('那一行旁，半行仓粮，抄偏的那行，那行不行，行走。','行'),['háng','háng','háng','xíng','xíng','xíng']);
+});
+
+test('return from wood trial preserves shavings, tipping and return readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('斜得很醒目，学得又快，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('卷屑，一卷书。','卷'),['juǎn','juàn']);
+ assert.deepEqual(r('将鞋倒过来，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('将木头还回，还在。','还'),['huán','hái']);
+ assert.deepEqual(r('只带小包，一只手。','只'),['zhǐ','zhī']);
+});
+
+test('clearing a doorway uses the disposal preposition',()=>{ assert.match(romanizeWithMap('将门口让开。').pinyin,/^jiāng/); });
+
+test('paired practice keeps restrictive, repeat and neutral complement readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只念纸上，只叫塔维，只晃了，只帮她，只重做，只瞥到，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('重做一只框，只重做，重量。','重'),['chóng','chóng','zhòng']);
+ assert.deepEqual(r('记不记得，说得有点，拨得顺，得到回答。','得'),['de','de','de','dé']);
+ assert.deepEqual(r('短短地，地面。','地'),['de','dì']);
+ assert.deepEqual(r('微小调节，调查。','调'),['tiáo','diào']);
+ assert.deepEqual(r('倒是真的，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('布卷，一卷书。','卷'),['juǎn','juàn']);
 });

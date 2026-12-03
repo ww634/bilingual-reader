@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-398",
+  "chapter_sha256": "9ed9bb4e947a897f1a3acebb6ca497042f562ff58ef5cc77e1597d9a1d2ae7b8",
+  "catalog_sha256": "31b9a8b100fb8b272ca9136cb5ddbd6e7082f46486337f49b91e67d7d89937c5",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-11-28T14:39:08.800109+00:00",
+  "review": {
+    "editorial": "Separate editorial reread checked the complete visit and its aftermath; revised the last exchange to avoid inventing a carried meal, then reread the transition and dialogue.",
+    "continuity_or_facts": "Checked the agreed appointment, recovery before travel, distinct account entries, limited documentary evidence versus conjecture, unresolved payments and personal knowledge boundaries.",
+    "english_alignment": "Read each sentence and local English span, corrected contextual readings through tested dictionary helpers, and visually inspected phone pinyin opening plus character midpoint and full ending continuation."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-398-beginning.png",
+      "sha256": "58fa9c706d171418823b6e45123a4fe6dd0a248a0196e5ed5ab5fe1d0bc26c74",
+      "notes": "Read the pinyin opening at phone width: English guides remain meaningful and visible, punctuation, word colours and wrapping are legible."
+    },
+    {
+      "section": "middle",
+      "pair": 13,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-398-middle.png",
+      "sha256": "ad21cbccf45bc96a29a2a1fb00843336bbbdc334715b4f7d7c074eaab5923263",
+      "notes": "Read the midpoint sentence in characters at phone width: source and English clause continuations remain readable, with punctuation and category colours retained."
+    },
+    {
+      "section": "end",
+      "pair": 25,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-398-end.png",
+      "sha256": "d804f80447c799760f4b98db39617c174133a02cf9a118cac453053a47724d4f",
+      "notes": "Read the ending through the final sentence and any page continuation: complete English guide and source punctuation remain visible without clipping."
+    }
+  ]
+}

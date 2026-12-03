@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-399",
+  "chapter_sha256": "e077fb8cbbc36063cfb251481df04b12869fd55b0c6aee1c4ce11cb0f082b709",
+  "catalog_sha256": "e45f434808583d6cb403e31a2cf0f27c27a5c6eead524d59f8e75c18ed54f523",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-03T16:50:23.168809+00:00",
+  "review": {
+    "editorial": "Separately reread the complete return scene and revised an unsupported document transfer plus an ambiguous final request, preserving independent aims, humour and space for a disappointing outcome. Batch reread clarified one information handoff before a response; re-reviewed the changed sentence and repeated all required reader samples.",
+    "continuity_or_facts": "Checked the three-day assignment, elapsed time, original and revised drawings, retained model, report versus witnessed knowledge, small fitting success versus loaded approval and unchanged injury limits.",
+    "english_alignment": "Reviewed every sentence and local English span, tested contextual dictionary corrections and inspected phone pinyin opening, character midpoint continuation and full final continuation in the reader."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-399-beginning.png",
+      "sha256": "e1a896f8340c0c7f7d5ccdb5ec93ff1aa992054a4c2ee4d6de9e4d948dd311c2",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 14,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-399-middle.png",
+      "sha256": "b9ce05cfee4a59a6673478601b7bc1a30ad34efd5a2c509e0766ecde24002d22",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 27,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-399-end.png",
+      "sha256": "9d7688fcaf25aa1944369bda9b478180da01a70548c88e79d6ed195de528a7f1",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    },
+    {
+      "section": "extra",
+      "pair": 23,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-399-handoff.png",
+      "notes": "Read the revised sentence and its continuation in the actual reader: the information is explicitly shared before the response and meaningful local English remains visible.",
+      "sha256": "f0b7c31c0483c190b0906f04896ab34e79311be2118908a3e81c7742a34697aa"
+    }
+  ]
+}

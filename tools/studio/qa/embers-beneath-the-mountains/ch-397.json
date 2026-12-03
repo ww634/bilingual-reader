@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-397",
+  "chapter_sha256": "074cfb116022faf42348e90c36d5f0a1d46524eb7478a20f57cd31ce95ce7d15",
+  "catalog_sha256": "a8edde0e0d23d065ef1b04eca17efb175a8ae00dd18ab91a902dcc69f0eb0ab7",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-11-28T14:29:59.755953+00:00",
+  "review": {
+    "editorial": "Separate reread checked the ordinary warm-up, dry handling correction and one developed practice attempt; added explicit information sharing before a friend responds, then reread the transition to the forthcoming visit.",
+    "continuity_or_facts": "Verified fixed-slot timing, a newly received movement note versus casting permission, unchanged whole paired samples and support, brief handling versus lifting or duration gain, cancellation and unloading order, and fatigue ending further attempts.",
+    "english_alignment": "Reviewed every fixed Chinese sentence and distinct local English span; contextual readings were corrected through tested dictionary helpers. Phone pinyin and character previews retain meaningful English through the middle action and complete final continuation."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-397-beginning.png",
+      "sha256": "d54a0aa964b70d6701477fc506ff114b5a24a74fe90376fe266725bef227de8b",
+      "notes": "Read the pinyin opening at phone width: English guides remain meaningful and visible, punctuation, word colours and wrapping are legible."
+    },
+    {
+      "section": "middle",
+      "pair": 14,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-397-middle.png",
+      "sha256": "0016b185109845d43b0db03cf23e7d16da873af82d321ce74ae68bd44ce6bf33",
+      "notes": "Read the midpoint sentence in characters at phone width: source and English clause continuations remain readable, with punctuation and category colours retained."
+    },
+    {
+      "section": "end",
+      "pair": 27,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-397-end.png",
+      "sha256": "dc2385f6551afcec4d9a82a73b63bee2dbf1963e23d60488cb978af62289468c",
+      "notes": "Read the ending through the final sentence and any page continuation: complete English guide and source punctuation remain visible without clipping."
+    }
+  ]
+}

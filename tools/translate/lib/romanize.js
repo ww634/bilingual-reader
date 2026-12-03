@@ -344,7 +344,7 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/跟着手/g)) syllables[m.index + 1] = aspectSyllable;
       for (const m of run.matchAll(/重新上载/g)) syllables[m.index + 3] = loadSyllable;
       for (const m of run.matchAll(/数钱|数到第五|数出第七/g)) syllables[m.index] = countSyllable;
-      for (const m of run.matchAll(/将门支住/g)) syllables[m.index] = pinyin("将来", { type: "array", toneType: "symbol" })[0];
+      for (const m of run.matchAll(/将门支住|将门口让开/g)) syllables[m.index] = pinyin("将来", { type: "array", toneType: "symbol" })[0];
       for (const m of run.matchAll(/只送干的/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/没收另外/g)) syllables[m.index] = negativeHaveSyllable;
       for (const m of run.matchAll(/(?<=两只手忽然)长好/g)) syllables[m.index] = growingSyllable;
@@ -440,6 +440,34 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/卷在袋旁/g)) syllables[m.index] = rolledSyllable;
       for (const m of run.matchAll(/新缝过/g)) syllables[m.index + 1] = pinyin("缝纫", { type: "array", toneType: "symbol" })[0];
       for (const m of run.matchAll(/散绳/g)) syllables[m.index] = pinyin("零散", { type: "array", toneType: "symbol" })[1];
+      for (const m of run.matchAll(/放得很直|转得很小|走得顺|答得快了些|说得像什么/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/卷过膝头/g)) syllables[m.index] = rolledSyllable;
+      for (const m of run.matchAll(/只听那句|只弯到|只做不疼|只留给受伤|只低头去拣/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/木托多重/g)) syllables[m.index + 3] = heavySyllable;
+      for (const m of run.matchAll(/将纸还回/g)) syllables[m.index + 2] = returnSyllable;
+      for (const m of run.matchAll(/只到木边|只叫他走到|只握了/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/抓得太实|想得更明白|看得眼酸|等得久/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/重走时/g)) syllables[m.index] = againSyllable;
+      for (const m of run.matchAll(/倒比方才/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/都得照着|还得借/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/只在那|只在这里/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/得按他们/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/重核/g)) syllables[m.index] = againSyllable;
+      for (const m of run.matchAll(/斜得很醒目|学得又快/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/卷屑/g)) syllables[m.index] = rolledSyllable;
+      for (const m of run.matchAll(/将鞋倒过来/g)) syllables[m.index + 2] = pourSyllable;
+      for (const m of run.matchAll(/将木头还回/g)) syllables[m.index + 3] = returnSyllable;
+      for (const m of run.matchAll(/只带小包/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/只念纸上|只叫塔维|只晃了|只帮她|只重做|只瞥到/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/重做一只框|只重做/g)) syllables[m.index + (m[0].startsWith('只') ? 1 : 0)] = againSyllable;
+      for (const m of run.matchAll(/记不记得/g)) syllables[m.index + 3] = complementSyllable;
+      for (const m of run.matchAll(/说得有点|拨得顺/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/短短地/g)) syllables[m.index + 2] = complementSyllable;
+      for (const m of run.matchAll(/微小调节/g)) syllables[m.index + 2] = pinyin('调节', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/倒是真的/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/布卷/g)) syllables[m.index + 1] = rolledSyllable;
+      for (const m of run.matchAll(/那一行旁|半行仓粮|抄偏的那行/g)) syllables[m.index + m[0].indexOf('行')] = tradeSyllable;
+
       const words = jieba.cut(run);
       let ci = 0;          // char index within the run
       let firstWord = true;
