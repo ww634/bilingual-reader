@@ -663,3 +663,52 @@ test('paired practice keeps restrictive, repeat and neutral complement readings'
  assert.deepEqual(r('倒是真的，人跌倒。','倒'),['dào','dǎo']);
  assert.deepEqual(r('布卷，一卷书。','卷'),['juǎn','juàn']);
 });
+
+test('buoy sample trade preserves contextual action and signal readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('红布还给，刚还回来的绳，还在。','还'),['huán','huán','hái']);
+ assert.deepEqual(r('抱得太松，饿得很，挨得很近，袖口卷得，还得让人，找不找得到，得到回答。','得'),['de','de','de','de','děi','de','dé']);
+ assert.deepEqual(r('又卷过，袖口卷得，一卷书。','卷'),['juǎn','juǎn','juàn']);
+ assert.deepEqual(r('只抬了抬，只在缓水里，只靠一根管，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('新钻的孔，钻石。','钻'),['zuān','zuàn']);
+ assert.deepEqual(r('钱没收着，没收物品。','没'),['méi','mò']);
+ assert.deepEqual(r('水倒了，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('要同行的人，银行。','行'),['xíng','háng']);
+ assert.deepEqual(r('难听的调，调节。','调'),['diào','tiáo']);
+});
+
+test('observing a defender keeps seeing separate from guarding',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('想看守的人，看守仓库。','看'),['kàn','kān']);
+ assert.deepEqual(r('只认腰侧，只带了一壶，一只手。','只'),['zhǐ','zhǐ','zhī']);
+});
+
+test('empty carrier review keeps restriction and obligation readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('得另说，得到回答。','得'),['děi','dé']);
+ assert.deepEqual(r('只拿一张，只记今天，一只手。','只'),['zhǐ','zhǐ','zhī']);
+});
+
+test('meal and paper boat keep gripping, return and rubbing readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('布包夹在，先夹走，夹袄。','夹'),['jiā','jiā','jiá']);
+ assert.deepEqual(r('还给他要不要，晚上还给他，还在。','还'),['huán','huán','hái']);
+ assert.deepEqual(r('拓样，开拓。','拓'),['tà','tuò']);
+ assert.deepEqual(r('倒想先缩，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('写得漂亮，得到回答。','得'),['de','dé']);
+});
+
+test('keeping drawings distinguishes restriction and a clasped sheet',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只交一张，只交写得，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('把图夹好，夹袄。','夹'),['jiā','jiá']);
+});
+
+test('hairline carrier lift keeps aspect, gripping and complement readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('画着手，着火。','着'),['zhe','zháo']);
+ assert.deepEqual(r('夹在桌旁，夹袄。','夹'),['jiā','jiá']);
+ assert.deepEqual(r('只在桌边，只试这一线，只觉得右边，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('抓得越紧，压得很清楚，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('同起初一样，一二三。','一'),['yí','yī']);
+});

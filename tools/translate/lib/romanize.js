@@ -468,6 +468,34 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/布卷/g)) syllables[m.index + 1] = rolledSyllable;
       for (const m of run.matchAll(/那一行旁|半行仓粮|抄偏的那行/g)) syllables[m.index + m[0].indexOf('行')] = tradeSyllable;
 
+      for (const m of run.matchAll(/红布还给|刚还回来的绳/g)) syllables[m.index + (m[0].startsWith('红布') ? 2 : 1)] = returnSyllable;
+      for (const m of run.matchAll(/抱得太松|饿得很|挨得很近/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/又卷过/g)) syllables[m.index + 1] = rolledSyllable;
+      for (const m of run.matchAll(/袖口卷得/g)) { syllables[m.index + 2] = rolledSyllable; syllables[m.index + 3] = complementSyllable; }
+      for (const m of run.matchAll(/只抬了抬|只在缓水里|只靠一根管/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/新钻的孔/g)) syllables[m.index + 1] = pinyin('钻孔', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/还得让人/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/钱没收着/g)) syllables[m.index + 1] = negativeHaveSyllable;
+      for (const m of run.matchAll(/水倒了/g)) syllables[m.index + 1] = pourSyllable;
+      for (const m of run.matchAll(/找不找得到/g)) syllables[m.index + 3] = complementSyllable;
+      for (const m of run.matchAll(/要同行的人/g)) syllables[m.index + 2] = pinyin('行走', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/难听的调/g)) syllables[m.index + 3] = pinyin('曲调', {type:'array',toneType:'symbol'})[1];
+      for (const m of run.matchAll(/想看守的人/g)) syllables[m.index + 1] = pinyin('看见', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/只认腰侧|只带了一壶/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/得另说/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/只拿一张|只记今天/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/布包夹在|先夹走/g)) syllables[m.index + (m[0].startsWith('布包') ? 2 : 1)] = grippingSyllable;
+      for (const m of run.matchAll(/还给他要不要|晚上还给他/g)) syllables[m.index + (m[0].startsWith('晚上') ? 2 : 0)] = returnSyllable;
+      for (const m of run.matchAll(/拓样/g)) syllables[m.index] = pinyin('拓本', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/倒想先缩/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/写得漂亮/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只交一张|只交写得/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/把图夹好/g)) syllables[m.index + 2] = grippingSyllable;
+      for (const m of run.matchAll(/画着手/g)) syllables[m.index + 1] = aspectSyllable;
+      for (const m of run.matchAll(/夹在桌旁/g)) syllables[m.index] = grippingSyllable;
+      for (const m of run.matchAll(/只在桌边|只试这一线|只觉得右边/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/抓得越紧|压得很清楚/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/同起初一样/g)) syllables[m.index + 3] = pinyin('一旦', {type:'array',toneType:'symbol'})[0];
       const words = jieba.cut(run);
       let ci = 0;          // char index within the run
       let firstWord = true;

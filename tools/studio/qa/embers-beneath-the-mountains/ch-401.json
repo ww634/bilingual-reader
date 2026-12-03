@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-401",
+  "chapter_sha256": "405e955214974d8c3b0d9e0d0399dec11d03da01ce72628491202c64d97f87e6",
+  "catalog_sha256": "cb07a9bce9483251f9c0bd35ecc6b7821947f79a654380af12acd04c92702322",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-03T17:15:03.112136+00:00",
+  "review": {
+    "editorial": "Separate whole-scene review corrected prop continuity and removed an unsupported storage reference; reread negotiation and cleanup for place, task, independent motives and relaxed pacing.",
+    "continuity_or_facts": "Checked the previous sample visit, limited buyer response rather than sale or order, original versus new hole, retained injury and walking limits, information repeated when unheard and no new trip or combat permission.",
+    "english_alignment": "Reviewed all sentence-local English and word spans; contextual pinyin corrected through tested dictionary helpers. Read phone pinyin opening and character midpoint/end, desktop wrapping and complete saved-sentence context without paid speech."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-401-beginning.png",
+      "sha256": "1c0737c7b278a4ab28a612e9dd435967218e4bb6b254bb1797eb3f39865f5f9f",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 13,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-401-middle.png",
+      "sha256": "9b48249f82c9834987ac4611bba23d5e35775ef7a1582f2eb25c5c536e9bd3ad",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 25,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-401-end.png",
+      "sha256": "c4e8862d4a66853b1d26b030dd19f62f2f5d1eb4af1c68c3b95af057e8bab2b6",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    },
+    {
+      "section": "extra",
+      "pair": 13,
+      "mode": "characters",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-401-desktop.png",
+      "sha256": "1bf4d932cbe20037afcf934423733941c7c96d00d0531918d1f0bbe8c1f1da88",
+      "notes": "Read centred desktop layout with meaningful English and word colours."
+    },
+    {
+      "section": "extra",
+      "pair": 13,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-401-saved.png",
+      "sha256": "9c806b47593bc99f8252dddf6bb274d975d3562ba9a686690db8f730428e12d0",
+      "notes": "Opened word context and saved the complete single Chinese sentence and faithful English; observed Saved. Listen/dictation share these sentence-sized pairs; no paid voice triggered."
+    }
+  ]
+}
