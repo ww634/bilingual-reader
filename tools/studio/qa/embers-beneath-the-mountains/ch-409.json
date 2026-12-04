@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-409",
+  "chapter_sha256": "5246a94941b30a86c272f6b7321058b9962a3db44132105267551d68dc6c51e2",
+  "catalog_sha256": "ab8b0ac91fd57b50466ac4da6fb45e56df83d64d7f1ceb544d9dc74a749d8bc2",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-04T12:21:39.899830+00:00",
+  "review": {
+    "editorial": "Separate prose reread corrected the rehearsal wording, established property and instructor name before encoding; reread the revised physical sequence and ending. Natural single-scene pacing retained.",
+    "continuity_or_facts": "Checked chronology, prior practice numbering, apparatus, contact/release sequence, symptoms and existing permissions against actual recent chapters. No unsupported capability or clearance added.",
+    "english_alignment": "Read every sentence and alignment, corrected span collisions and awkward English, reviewed generated title and all sentence pinyin. Phone samples in both scripts show complete local guides; examined the flagged relative clause."
+  },
+  "warning_resolutions": {
+    "pair-24-chunk-6-coarse": "Retained a seven-character grammatical object phrase as one contiguous relative clause; its exact English span is meaningful. Inspected the ending at phone width: complete guide, no clipping or missing translation; the pair remains one sentence."
+  },
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-409-beginning.png",
+      "sha256": "b83f1b71d2e0e5d431701808220073771b0e136ce3ab09dda5f8e7e3d6b79117",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 13,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-409-middle.png",
+      "sha256": "9a96bb258fa27c76fd8cce8e8ffb2580fbf5a8e51142172a5ba3bab075d28d15",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 24,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-409-end.png",
+      "sha256": "49c04c4eaad3554da74874ed2c58cc39ab2fb1ab068194a3e65c3b4a34fdd338",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-407",
+  "chapter_sha256": "f63ca84d5b47a032087d8648c925036551f89d72aaa3f8cdeff3002632bd33a2",
+  "catalog_sha256": "2ff9e786c7b91e7529832fbfe8e2bbe328aa265db27e68af77de71fbe8070206",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-04T12:05:48.302382+00:00",
+  "review": {
+    "editorial": "Separate reread checked familiar cue versus new intention, developed dry correction and an honest recorded outcome. Revisited the previous stop-cue scene and reread the peer invitation and time boundary.",
+    "continuity_or_facts": "Verified an agreed visible gentle cue with ordinary controls, one familiar contact-only setting, both palms retained through cancellation, baseline before unload and release, no live lift or second casting attempt, and an ordinary-tool invitation only.",
+    "english_alignment": "Reviewed each local English guide and distinct word span; contextual pinyin uses tested helpers. Read phone pinyin beginning and character midpoint/full ending continuations with meaningful English, punctuation and colours."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-407-beginning.png",
+      "sha256": "5f1e1dcdbd76be0f773836e8588ee0c0c1b441d00c0d342e5d9df37b735e093d",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 13,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-407-middle.png",
+      "sha256": "6b0a85b011156dcb772a15ea7c3ff101956b5159c3eba4880dcd961e048aa446",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 24,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-407-end.png",
+      "sha256": "2acc23dcf5177ae90666e9761ab44ce468af0b5ac4b12ad49318cd40d2cb221b",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    }
+  ]
+}

@@ -120,6 +120,16 @@ export function romanizeWithMap(text) {
       while (j < srcChars.length && HAN_CHAR.test(srcChars[j])) j++;
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
+      // Street conversation: workmanship, voice volume and healing remain distinct.
+      for (const m of run.matchAll(/磨得漂亮|答得太响/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=听清后头)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/倒(?=没有|真想)/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/声量/g)) syllables[m.index + 1] = pinyin("音量", {type:"array",toneType:"symbol"})[1];
+      for (const m of run.matchAll(/手长好/g)) syllables[m.index + 1] = growingSyllable;
+      // Complement markers, explicit "only", and a line of copied writing.
+      for (const m of run.matchAll(/慢得连|画得很稳/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=空手再走|收拾)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/那行抄错/g)) syllables[m.index + 1] = tradeSyllable;
       for (const match of run.matchAll(/手背/g)) syllables[match.index + 1] = backSyllable;
       // Elliptical self-tying question; exclude explicit needle/stabbing objects.
       for (const match of run.matchAll(/自己扎的$/g)) syllables[match.index + 2] = bandageSyllable;
@@ -496,6 +506,18 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/只在桌边|只试这一线|只觉得右边/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/抓得越紧|压得很清楚/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/同起初一样/g)) syllables[m.index + 3] = pinyin('一旦', {type:'array',toneType:'symbol'})[0];
+      for (const m of run.matchAll(/要重量/g)) { syllables[m.index + 1] = againSyllable; syllables[m.index + 2] = pinyin('测量', {type:'array',toneType:'symbol'})[1]; }
+      for (const m of run.matchAll(/按着不还/g)) syllables[m.index + 3] = returnSyllable;
+      for (const m of run.matchAll(/松得太早/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/话倒把/g)) syllables[m.index + 1] = pourSyllable;
+      for (const m of run.matchAll(/不只在提/g)) syllables[m.index + 1] = onlySyllable;
+      for (const m of run.matchAll(/还得听/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/只同宋远/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/起得比|答得慢|退得少/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/腋下一夹/g)) syllables[m.index + 3] = grippingSyllable;
+      for (const m of run.matchAll(/只一小段|只碰布|只替自己|只为了/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/还得去取/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/倒肯/g)) syllables[m.index] = pourSyllable;
       const words = jieba.cut(run);
       let ci = 0;          // char index within the run
       let firstWord = true;

@@ -712,3 +712,41 @@ test('hairline carrier lift keeps aspect, gripping and complement readings',()=>
  assert.deepEqual(r('抓得越紧，压得很清楚，得到回答。','得'),['de','de','dé']);
  assert.deepEqual(r('同起初一样，一二三。','一'),['yí','yī']);
 });
+
+test('inspection distinguishes remeasurement from weight and withheld return',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('要重量，重量。','重'),['chóng','zhòng']);
+ assert.deepEqual(r('要重量，重量。','量'),['liáng','liàng']);
+ assert.deepEqual(r('按着不还，还在。','还'),['huán','hái']);
+ assert.deepEqual(r('松得太早，得到回答。','得'),['de','dé']);
+ assert.deepEqual(r('话倒把，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('不只在提，一只手。','只'),['zhǐ','zhī']);
+});
+
+test('familiar stop cue retains obligation and restrictive readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('还得听，得到回答。','得'),['děi','dé']);
+ assert.deepEqual(r('只同宋远，一只手。','只'),['zhǐ','zhī']);
+});
+
+test('early peer practice keeps complement and restrictive readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('起得比，答得慢，退得少，还得去取，得到回答。','得'),['de','de','de','děi','dé']);
+ assert.deepEqual(r('腋下一夹，夹袄。','夹'),['jiā','jiá']);
+ assert.deepEqual(r('只一小段，只碰布，只替自己，只为了，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('倒肯，人跌倒。','倒'),['dào','dǎo']);
+});
+test('marker practice keeps complements, copied lines and only distinct',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('慢得连自己都嫌难看，画得很稳，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('只空手再走，只收拾，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('那行抄错的字，行走。','行'),['háng','xíng']);
+});
+test('street dialogue distinguishes voice volume, complements and healing',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('磨得漂亮，答得太响，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('只听清后头，一只手。','只'),['zhǐ','zhī']);
+ assert.deepEqual(r('倒没有，倒真想，人跌倒。','倒'),['dào','dào','dǎo']);
+ assert.deepEqual(r('声量，测量。','量'),['liàng','liáng']);
+ assert.deepEqual(r('手长好，长短。','长'),['zhǎng','cháng']);
+});
