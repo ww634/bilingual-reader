@@ -1,0 +1,4625 @@
+{
+  "id": "ch-413",
+  "book_id": "embers-beneath-the-mountains",
+  "language": "zh",
+  "version": 1,
+  "title": {
+    "target": "gàoshì shàng de míngzì",
+    "english": "The Name on the Notice",
+    "hanzi": "告示上的名字"
+  },
+  "pairs": [
+    {
+      "target": "dìèrrì zǎokè hòu , dōngláng xià duō le yìzhāng gàoshì , yāo shíxí rénjiā de jiāshǔ hé hézuò huò háng lái xuégōng kàn yǎnliàn , shíchén xiě zài liǎng rìhòu de wǔhòu , xiàmiàn yǐjīng yǒurén jǐ zhe wèn néng bunéng dài háizi .",
+      "english": "After morning class the next day, a new notice in the east corridor invited placement families and partner freight firms to watch an academy demonstration; the written time was two days later in the afternoon, and people were already crowding below it to ask whether they could bring children.",
+      "hanzi": "第二日早课后，东廊下多了一张告示，邀实习人家的家属和合作货行来学宫看演练，时辰写在两日后的午后，下面已经有人挤着问能不能带孩子。\n",
+      "alignment": [
+        {
+          "english": "the next day",
+          "target": "dìèrrì",
+          "hanzi": "第二日",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "After morning class",
+          "target": "zǎokè hòu",
+          "hanzi": "早课后",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "in the east corridor",
+          "target": "dōngláng xià",
+          "hanzi": "东廊下",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "a new",
+          "target": "duō le yìzhāng",
+          "hanzi": "多了一张",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "notice",
+          "target": "gàoshì",
+          "hanzi": "告示",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "invited",
+          "target": "yāo",
+          "hanzi": "邀",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "placement",
+          "target": "shíxí rénjiā de",
+          "hanzi": "实习人家的",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "families",
+          "target": "jiāshǔ",
+          "hanzi": "家属",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "and",
+          "target": "hé",
+          "hanzi": "和",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "partner",
+          "target": "hézuò",
+          "hanzi": "合作",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "freight firms",
+          "target": "huò háng",
+          "hanzi": "货行",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "an academy",
+          "target": "lái xuégōng",
+          "hanzi": "来学宫",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "to watch",
+          "target": "kàn",
+          "hanzi": "看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "demonstration",
+          "target": "yǎnliàn",
+          "hanzi": "演练",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "the written time was",
+          "target": "shíchén xiě zài",
+          "hanzi": "时辰写在",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "two days later",
+          "target": "liǎng rìhòu de",
+          "hanzi": "两日后的",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "in the afternoon",
+          "target": "wǔhòu",
+          "hanzi": "午后",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "below it",
+          "target": "xiàmiàn",
+          "hanzi": "下面",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "already",
+          "target": "yǐjīng",
+          "hanzi": "已经",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "people",
+          "target": "yǒurén",
+          "hanzi": "有人",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "crowding",
+          "target": "jǐ zhe",
+          "hanzi": "挤着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "to ask",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "whether they could",
+          "target": "néng bunéng",
+          "hanzi": "能不能",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "bring",
+          "target": "dài",
+          "hanzi": "带",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "children",
+          "target": "háizi",
+          "hanzi": "孩子",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "tǎ wéi hái méi dú dào mòwěi , yīwén biàn cóng tā jiān páng tàn guòtóu , shuō ruòzhēn néngdài , zìjǐ xiǎng kàn liáng jiàoxí zěnme tóng yìpái háizi jiǎng bié shēnshǒu .",
+      "english": "Before Tavi finished reading, Iven leaned over his shoulder and said that if children really could come, he wanted to see how Instructor Liang would tell a whole row of them to keep their hands back.",
+      "hanzi": "塔维还没读到末尾，伊文便从他肩旁探过头，说若真能带，自己想看梁教习怎么同一排孩子讲别伸手。\n",
+      "alignment": [
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "Before",
+          "target": "hái méi",
+          "hanzi": "还没",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "finished reading",
+          "target": "dú dào mòwěi",
+          "hanzi": "读到末尾",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "Iven",
+          "target": "yīwén",
+          "hanzi": "伊文",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "and",
+          "target": "biàn",
+          "hanzi": "便",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "over his shoulder",
+          "target": "cóng tā jiān páng",
+          "hanzi": "从他肩旁",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "leaned",
+          "target": "tàn guòtóu",
+          "hanzi": "探过头",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "if",
+          "target": "ruò",
+          "hanzi": "若",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "really",
+          "target": "zhēn",
+          "hanzi": "真",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "could come",
+          "target": "néngdài",
+          "hanzi": "能带",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "he",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wanted",
+          "target": "xiǎng",
+          "hanzi": "想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to see",
+          "target": "kàn",
+          "hanzi": "看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Instructor Liang",
+          "target": "liáng jiàoxí",
+          "hanzi": "梁教习",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "how",
+          "target": "zěnme",
+          "hanzi": "怎么",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a whole row",
+          "target": "tóng yìpái",
+          "hanzi": "同一排",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "of them",
+          "target": "háizi",
+          "hanzi": "孩子",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "would tell",
+          "target": "jiǎng",
+          "hanzi": "讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to keep their hands back",
+          "target": "bié shēnshǒu",
+          "hanzi": "别伸手",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "gàoshì shàng xiě de shì jiàoxí duìliàn , xuéyuán jiǎngshù , méi shuō tǎ wéi yě yào shàngqù , zhàn zài pángbiān de táng ruì què niē zhe lìng yìzhāng zhǐ , liǎnsè búdàhǎo .",
+      "english": "The notice listed instructors sparring and students speaking, without saying Tavi would take part; Tang Rui stood nearby but was clutching a different sheet, her expression unhappy.",
+      "hanzi": "告示上写的是教习对练、学员讲述，没说塔维也要上去，站在旁边的唐芮却捏着另一张纸，脸色不大好。\n",
+      "alignment": [
+        {
+          "english": "The notice",
+          "target": "gàoshì shàng",
+          "hanzi": "告示上",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "listed",
+          "target": "xiě de shì",
+          "hanzi": "写的是",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "instructors",
+          "target": "jiàoxí",
+          "hanzi": "教习",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "sparring",
+          "target": "duìliàn",
+          "hanzi": "对练",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "students",
+          "target": "xuéyuán",
+          "hanzi": "学员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "speaking",
+          "target": "jiǎngshù",
+          "hanzi": "讲述",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "without saying",
+          "target": "méi shuō",
+          "hanzi": "没说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "would take part",
+          "target": "yě yào shàngqù",
+          "hanzi": "也要上去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "stood nearby",
+          "target": "zhàn zài pángbiān de",
+          "hanzi": "站在旁边的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "but was",
+          "target": "què",
+          "hanzi": "却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "clutching",
+          "target": "niē zhe",
+          "hanzi": "捏着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a different",
+          "target": "lìng yìzhāng",
+          "hanzi": "另一张",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "sheet",
+          "target": "zhǐ",
+          "hanzi": "纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "her expression unhappy",
+          "target": "liǎnsè búdàhǎo",
+          "hanzi": "脸色不大好",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "tā wèn lái tiē gàoshì de nǚ bànshìyuán , wèishénme zìjǐ de míngzì hòutou gēnzhe duǎn dùn , zìjǐ zuórì zhǐ dāying lái tányitán , bìng méiyǒu dāying tí zhe tā yǎn .",
+      "english": "She asked the female clerk posting the notice why “short shield” followed her name: yesterday she had agreed only to come and talk, not to demonstrate with it in her hand.",
+      "hanzi": "她问来贴告示的女办事员，为什么自己的名字后头跟着短盾，自己昨日只答应来谈一谈，并没有答应提着它演。\n",
+      "alignment": [
+        {
+          "english": "She",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "posting the notice",
+          "target": "lái tiē gàoshì de",
+          "hanzi": "来贴告示的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "the female clerk",
+          "target": "nǚ bànshìyuán",
+          "hanzi": "女办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "why",
+          "target": "wèishénme",
+          "hanzi": "为什么",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "her",
+          "target": "zìjǐ de",
+          "hanzi": "自己的",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "name",
+          "target": "míngzì",
+          "hanzi": "名字",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "followed",
+          "target": "hòutou gēnzhe",
+          "hanzi": "后头跟着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "short shield",
+          "target": "duǎn dùn",
+          "hanzi": "短盾",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "yesterday she",
+          "target": "zìjǐ zuórì",
+          "hanzi": "自己昨日",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "only",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "had agreed",
+          "target": "dāying",
+          "hanzi": "答应",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "to come and talk",
+          "target": "lái tányitán",
+          "hanzi": "来谈一谈",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "not to",
+          "target": "bìng méiyǒu dāying",
+          "hanzi": "并没有答应",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "with it in her hand",
+          "target": "tí zhe tā",
+          "hanzi": "提着它",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "demonstrate",
+          "target": "yǎn",
+          "hanzi": "演",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán jiāng zhǐ jiēguò qù , shuō yuán xiǎng ràng lái de rén kànjiàn dōngxī , yě kànjiàn xué guò de rén , búshì zhǐ kàn jiàoxí dǎ wán biàn huíqù , suíhòu wèn tā néngdài nǎ yíjiàn .",
+      "english": "The clerk took the paper, saying she had wanted visitors to see the equipment and also see people who had learned to use it, rather than just watch instructors fight and go home; then she asked which item Tang could bring.",
+      "hanzi": "办事员将纸接过去，说原想让来的人看见东西，也看见学过的人，不是只看教习打完便回去，随后问她能带哪一件。\n",
+      "alignment": [
+        {
+          "english": "The clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "the paper",
+          "target": "jiāng zhǐ",
+          "hanzi": "将纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "took",
+          "target": "jiēguò qù",
+          "hanzi": "接过去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "saying",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she had wanted",
+          "target": "yuán xiǎng",
+          "hanzi": "原想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "visitors",
+          "target": "ràng lái de rén",
+          "hanzi": "让来的人",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to see",
+          "target": "kànjiàn",
+          "hanzi": "看见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the equipment",
+          "target": "dōngxī",
+          "hanzi": "东西",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "also",
+          "target": "yě",
+          "hanzi": "也",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "see",
+          "target": "kànjiàn",
+          "hanzi": "看见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "people who had learned to use it",
+          "target": "xué guò de rén",
+          "hanzi": "学过的人",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "rather than",
+          "target": "búshì",
+          "hanzi": "不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "just",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "watch",
+          "target": "kàn",
+          "hanzi": "看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "instructors",
+          "target": "jiàoxí",
+          "hanzi": "教习",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "fight",
+          "target": "dǎ wán",
+          "hanzi": "打完",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "and go home",
+          "target": "biàn huíqù",
+          "hanzi": "便回去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "then",
+          "target": "suíhòu",
+          "hanzi": "随后",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "she asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tang",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "could bring",
+          "target": "néngdài",
+          "hanzi": "能带",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "which item",
+          "target": "nǎ yíjiàn",
+          "hanzi": "哪一件",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "táng ruì shuō xiànzài néngdài de búshì néng jiè de , jiù mùtou hái liúzài pù lǐ , tiěliào ná huílái yě shì yào chóngzhěng de , bùnéng bǎishàngqù , biàn jiào rén yǐwéi zìjǐ yǐjīng xiūhǎo le .",
+      "english": "Tang Rui said what she could bring now was not usable for an exchange: the old wood was still at the shop, and the returned iron still needed preparing again; putting it on display must not make people think she had already repaired it.",
+      "hanzi": "唐芮说现在能带的不是能借的，旧木头还留在铺里，铁料拿回来也是要重整的，不能摆上去，便叫人以为自己已经修好了。\n",
+      "alignment": [
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "now",
+          "target": "xiànzài",
+          "hanzi": "现在",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "what she could bring",
+          "target": "néngdài de",
+          "hanzi": "能带的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "was not",
+          "target": "búshì",
+          "hanzi": "不是",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "usable for an exchange",
+          "target": "néng jiè de",
+          "hanzi": "能借的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "old",
+          "target": "jiù",
+          "hanzi": "旧",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wood",
+          "target": "mùtou",
+          "hanzi": "木头",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "still",
+          "target": "hái",
+          "hanzi": "还",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "at",
+          "target": "liúzài",
+          "hanzi": "留在",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "the shop",
+          "target": "pù lǐ",
+          "hanzi": "铺里",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "iron",
+          "target": "tiěliào",
+          "hanzi": "铁料",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "returned",
+          "target": "ná huílái",
+          "hanzi": "拿回来",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "still needed",
+          "target": "yě shì",
+          "hanzi": "也是",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "preparing again",
+          "target": "yào chóngzhěng de",
+          "hanzi": "要重整的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "must not",
+          "target": "bùnéng",
+          "hanzi": "不能",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "putting it on display",
+          "target": "bǎishàngqù",
+          "hanzi": "摆上去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "make people",
+          "target": "biàn jiào rén",
+          "hanzi": "便叫人",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "think",
+          "target": "yǐwéi",
+          "hanzi": "以为",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "already",
+          "target": "yǐjīng",
+          "hanzi": "已经",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "repaired it",
+          "target": "xiūhǎo le",
+          "hanzi": "修好了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "tǎ wéi zhè cái tīng míngbái , tā búshì zài zhēng shuí de míngzì pái qiántou , biàn wǎng pángbiān nuó yìdiǎn , ràng hòutou de rén yě néng kànjiàn nà zhāng gàoshì .",
+      "english": "Only then did Tavi understand she was not arguing about whose name came first; he moved aside a little so people behind could see the notice too.",
+      "hanzi": "塔维这才听明白，她不是在争谁的名字排前头，便往旁边挪一点，让后头的人也能看见那张告示。\n",
+      "alignment": [
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "Only then",
+          "target": "zhè cái",
+          "hanzi": "这才",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "understand",
+          "target": "tīng míngbái",
+          "hanzi": "听明白",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "was not",
+          "target": "búshì",
+          "hanzi": "不是",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "arguing about",
+          "target": "zài zhēng",
+          "hanzi": "在争",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "whose",
+          "target": "shuí de",
+          "hanzi": "谁的",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "name",
+          "target": "míngzì",
+          "hanzi": "名字",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "came first",
+          "target": "pái qiántou",
+          "hanzi": "排前头",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "so",
+          "target": "biàn",
+          "hanzi": "便",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "aside",
+          "target": "wǎng pángbiān",
+          "hanzi": "往旁边",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "he moved",
+          "target": "nuó",
+          "hanzi": "挪",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "a little",
+          "target": "yìdiǎn",
+          "hanzi": "一点",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "people behind",
+          "target": "ràng hòutou de rén",
+          "hanzi": "让后头的人",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "too",
+          "target": "yě",
+          "hanzi": "也",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "could see",
+          "target": "néng kànjiàn",
+          "hanzi": "能看见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the notice",
+          "target": "nà zhāng gàoshì",
+          "hanzi": "那张告示",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán shuō búyòng zhēn jiè , zhǐ bǎi yi bǎi , táng ruì què yáotóu , shuō yào jiǎng shānlù nàtiān , zìjǐ kěn jiǎng , ruò yào jiǎng rújīn zhè tào dōngxī zěnyàng yòng , zìjǐ hái méifǎ jiǎng .",
+      "english": "The clerk said a real exchange was unnecessary, just a display, but Tang Rui shook her head: she was willing to describe that day on the mountain road; if it meant describing how to use this equipment now, she still could not.",
+      "hanzi": "办事员说不用真借，只摆一摆，唐芮却摇头，说要讲山路那天，自己肯讲，若要讲如今这套东西怎样用，自己还没法讲。\n",
+      "alignment": [
+        {
+          "english": "The clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "was unnecessary",
+          "target": "búyòng",
+          "hanzi": "不用",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a real exchange",
+          "target": "zhēn jiè",
+          "hanzi": "真借",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "just",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a display",
+          "target": "bǎi yi bǎi",
+          "hanzi": "摆一摆",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "but",
+          "target": "què",
+          "hanzi": "却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "shook her head",
+          "target": "yáotóu",
+          "hanzi": "摇头",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "to describe",
+          "target": "shuō yào jiǎng",
+          "hanzi": "说要讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the mountain road",
+          "target": "shānlù",
+          "hanzi": "山路",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "that day",
+          "target": "nàtiān",
+          "hanzi": "那天",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "she",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "was willing",
+          "target": "kěn jiǎng",
+          "hanzi": "肯讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "if it meant describing",
+          "target": "ruò yào jiǎng",
+          "hanzi": "若要讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "now",
+          "target": "rújīn",
+          "hanzi": "如今",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "this",
+          "target": "zhè tào",
+          "hanzi": "这套",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "equipment",
+          "target": "dōngxī",
+          "hanzi": "东西",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "how",
+          "target": "zěnyàng",
+          "hanzi": "怎样",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to use",
+          "target": "yòng",
+          "hanzi": "用",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she still could not",
+          "target": "zìjǐ hái méifǎ jiǎng",
+          "hanzi": "自己还没法讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        }
+      ]
+    },
+    {
+      "target": "tā shuō dào zhèlǐ , hòumiàn yígè xuéshēng wèn shìbushì nà huí yùjiàn qiǎng huò de , táng ruì huítóu kàn tā , shuō shì , suíhòu jiāng nà zhāng zhǐ zhé qǐ , méiyǒu shùnzhe tì tā tiān gùshì .",
+      "english": "At that, a student behind asked if it was the time they had encountered cargo robbers; Tang Rui looked back at him and said yes, then folded the sheet without adding to the story for him.",
+      "hanzi": "她说到这里，后面一个学生问是不是那回遇见抢货的，唐芮回头看他，说是，随后将那张纸折起，没有顺着替他添故事。\n",
+      "alignment": [
+        {
+          "english": "At that",
+          "target": "tā shuō dào zhèlǐ",
+          "hanzi": "她说到这里",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "behind",
+          "target": "hòumiàn",
+          "hanzi": "后面",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a",
+          "target": "yígè",
+          "hanzi": "一个",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "student",
+          "target": "xuéshēng",
+          "hanzi": "学生",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "if it was",
+          "target": "shìbushì",
+          "hanzi": "是不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "the time",
+          "target": "nà huí",
+          "hanzi": "那回",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "they had encountered",
+          "target": "yùjiàn",
+          "hanzi": "遇见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "cargo robbers",
+          "target": "qiǎng huò de",
+          "hanzi": "抢货的",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "looked back at him",
+          "target": "huítóu kàn tā",
+          "hanzi": "回头看他",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "yes",
+          "target": "shì",
+          "hanzi": "是",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "then",
+          "target": "suíhòu",
+          "hanzi": "随后",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "the",
+          "target": "jiāng nà zhāng",
+          "hanzi": "将那张",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "sheet",
+          "target": "zhǐ",
+          "hanzi": "纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "folded",
+          "target": "zhé qǐ",
+          "hanzi": "折起",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "without",
+          "target": "méiyǒu shùnzhe",
+          "hanzi": "没有顺着",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "for him",
+          "target": "tì tā",
+          "hanzi": "替他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "adding to the story",
+          "target": "tiān gùshì",
+          "hanzi": "添故事",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "nà xuéshēng hái xiǎng wèn , yīwén xiān zhǐ gàoshì shàng de shíchén , wèn tā shìbushì yào tì biéde kè yě zhàn zài zhèlǐ tīng wán , tǎ wéi tīngjiàn nà xuéshēng dūnāng yíjù , réng tuì kāi le .",
+      "english": "The student wanted to ask more, but Iven pointed first to the scheduled time and asked whether he planned to stand here through his other classes too; Tavi heard the student mutter something before stepping back.",
+      "hanzi": "那学生还想问，伊文先指告示上的时辰，问他是不是要替别的课也站在这里听完，塔维听见那学生嘟囔一句，仍退开了。\n",
+      "alignment": [
+        {
+          "english": "The student",
+          "target": "nà xuéshēng",
+          "hanzi": "那学生",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "more",
+          "target": "hái",
+          "hanzi": "还",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wanted to ask",
+          "target": "xiǎng wèn",
+          "hanzi": "想问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Iven",
+          "target": "yīwén",
+          "hanzi": "伊文",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "pointed",
+          "target": "zhǐ",
+          "hanzi": "指",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "scheduled",
+          "target": "gàoshì shàng de",
+          "hanzi": "告示上的",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "time",
+          "target": "shíchén",
+          "hanzi": "时辰",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "tā",
+          "hanzi": "他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "whether",
+          "target": "shìbushì",
+          "hanzi": "是不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "planned",
+          "target": "yào",
+          "hanzi": "要",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "his other classes",
+          "target": "tì biéde kè",
+          "hanzi": "替别的课",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "too",
+          "target": "yě",
+          "hanzi": "也",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to stand here",
+          "target": "zhàn zài zhèlǐ",
+          "hanzi": "站在这里",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "through",
+          "target": "tīng wán",
+          "hanzi": "听完",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "heard",
+          "target": "tīngjiàn",
+          "hanzi": "听见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "the student",
+          "target": "nà xuéshēng",
+          "hanzi": "那学生",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "mutter something",
+          "target": "dūnāng yíjù",
+          "hanzi": "嘟囔一句",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "before stepping back",
+          "target": "réng tuì kāi le",
+          "hanzi": "仍退开了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán kàn táng ruì bǎ zhǐ shōuzǒu , shēnshǒu yào huíqù , shuō míngzì kěyǐ gǎi , zìjǐ háiyào tóng jiàoxí hé wèizhì , bùnéng ná yìzhāng jiù de yòu tiēchūqù .",
+      "english": "Seeing Tang Rui put the paper away, the clerk reached to ask for it back, saying the name could be changed but she still had to check positions with the instructors and must not post an outdated sheet again.",
+      "hanzi": "办事员看唐芮把纸收走，伸手要回去，说名字可以改，自己还要同教习核位置，不能拿一张旧的又贴出去。\n",
+      "alignment": [
+        {
+          "english": "the clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "Seeing",
+          "target": "kàn",
+          "hanzi": "看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "the paper",
+          "target": "bǎ zhǐ",
+          "hanzi": "把纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "put",
+          "target": "shōuzǒu",
+          "hanzi": "收走",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "reached to ask for it back",
+          "target": "shēnshǒu yào huíqù",
+          "hanzi": "伸手要回去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "saying",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the name",
+          "target": "míngzì",
+          "hanzi": "名字",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "could be changed",
+          "target": "kěyǐ gǎi",
+          "hanzi": "可以改",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "still had to",
+          "target": "háiyào",
+          "hanzi": "还要",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "with the instructors",
+          "target": "tóng jiàoxí",
+          "hanzi": "同教习",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "check",
+          "target": "hé",
+          "hanzi": "核",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "positions",
+          "target": "wèizhì",
+          "hanzi": "位置",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "must not",
+          "target": "bùnéng",
+          "hanzi": "不能",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "an",
+          "target": "ná yìzhāng",
+          "hanzi": "拿一张",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "outdated sheet",
+          "target": "jiù de",
+          "hanzi": "旧的",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "again",
+          "target": "yòu",
+          "hanzi": "又",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "post",
+          "target": "tiēchūqù",
+          "hanzi": "贴出去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "táng ruì yóuyù yíxià , bǎ zhǐ gěi tā , què ràng tā dāngmiàn huàdiào duǎn dùn èr zì , búshì zhǐ dāying huíqù jìde .",
+      "english": "Tang Rui hesitated briefly and gave her the paper, but asked her to cross out the two characters for “short shield” there in front of her, rather than merely promise to remember later.",
+      "hanzi": "唐芮犹豫一下，把纸给她，却让她当面划掉短盾二字，不是只答应回去记得。\n",
+      "alignment": [
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "hesitated",
+          "target": "yóuyù",
+          "hanzi": "犹豫",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "briefly",
+          "target": "yíxià",
+          "hanzi": "一下",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the paper",
+          "target": "bǎ zhǐ",
+          "hanzi": "把纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "gave her",
+          "target": "gěi tā",
+          "hanzi": "给她",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "but",
+          "target": "què",
+          "hanzi": "却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asked her",
+          "target": "ràng tā",
+          "hanzi": "让她",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "there in front of her",
+          "target": "dāngmiàn",
+          "hanzi": "当面",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "to cross out",
+          "target": "huàdiào",
+          "hanzi": "划掉",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "short shield",
+          "target": "duǎn dùn",
+          "hanzi": "短盾",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "the two characters for",
+          "target": "èr zì",
+          "hanzi": "二字",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "rather than",
+          "target": "búshì",
+          "hanzi": "不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "merely",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "promise",
+          "target": "dāying",
+          "hanzi": "答应",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "later",
+          "target": "huíqù",
+          "hanzi": "回去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to remember",
+          "target": "jìde",
+          "hanzi": "记得",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "tǎ wéi yǐwéi bànshìyuán huì bù gāoxìng , tā què zhǎochū bǐ , huà le yǐhòu yòu wèn , ruò zhǐ jiǎngshù , zhàn zhe háishì zuò zhe , zìjǐ děi liúchū rén jìnchū de dìfāng .",
+      "english": "Tavi thought the clerk would be annoyed, but she found a pen, crossed it out and asked whether Tang would speak standing or sitting if she only talked; she had to leave room for people to get in and out.",
+      "hanzi": "塔维以为办事员会不高兴，她却找出笔，划了以后又问，若只讲述，站着还是坐着，自己得留出人进出的地方。\n",
+      "alignment": [
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "thought",
+          "target": "yǐwéi",
+          "hanzi": "以为",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "would be",
+          "target": "huì",
+          "hanzi": "会",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "annoyed",
+          "target": "bù gāoxìng",
+          "hanzi": "不高兴",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "but she",
+          "target": "tā què",
+          "hanzi": "她却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "found",
+          "target": "zhǎochū",
+          "hanzi": "找出",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "a pen",
+          "target": "bǐ",
+          "hanzi": "笔",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "crossed it out",
+          "target": "huà le yǐhòu",
+          "hanzi": "划了以后",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "and asked",
+          "target": "yòu wèn",
+          "hanzi": "又问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "if",
+          "target": "ruò",
+          "hanzi": "若",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "only",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "talked",
+          "target": "jiǎngshù",
+          "hanzi": "讲述",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "standing",
+          "target": "zhàn zhe",
+          "hanzi": "站着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "or",
+          "target": "háishì",
+          "hanzi": "还是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "sitting",
+          "target": "zuò zhe",
+          "hanzi": "坐着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she had to",
+          "target": "zìjǐ děi",
+          "hanzi": "自己得",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "leave",
+          "target": "liúchū",
+          "hanzi": "留出",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "for people to get in and out",
+          "target": "rén jìnchū de",
+          "hanzi": "人进出的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "room",
+          "target": "dìfāng",
+          "hanzi": "地方",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "\" wǒ xiǎng ná kōng mùtiáo zǒu yícì . \"",
+      "english": "“I'd like to walk through it once with an empty wooden strip.”",
+      "hanzi": "“我想拿空木条走一次。”\n",
+      "alignment": [
+        {
+          "english": "I'd",
+          "target": "wǒ",
+          "hanzi": "我",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "like",
+          "target": "xiǎng",
+          "hanzi": "想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "with",
+          "target": "ná",
+          "hanzi": "拿",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "empty",
+          "target": "kōng",
+          "hanzi": "空",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wooden strip",
+          "target": "mùtiáo",
+          "hanzi": "木条",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "to walk through it",
+          "target": "zǒu",
+          "hanzi": "走",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "once",
+          "target": "yícì",
+          "hanzi": "一次",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "táng ruì shuō de hěn màn , shuō xiān tóng sòng yuǎn jiǎngqīngchǔ , zhǐ zǒu zìjǐ liàn guò de tuìlù , bú jiè xìng , yě búràng wàitou lái de rén hūrán ná shénme wǎng zìjǐ shēnshàng zhāohū .",
+      "english": "Tang Rui spoke slowly: she would explain it to Song Yuan first, following only a retreat she had practiced, with no exchange and no visitor suddenly trying something on her body.",
+      "hanzi": "唐芮说得很慢，说先同宋远讲清楚，只走自己练过的退路，不借性，也不让外头来的人忽然拿什么往自己身上招呼。\n",
+      "alignment": [
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "spoke",
+          "target": "shuō de",
+          "hanzi": "说得",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "slowly",
+          "target": "hěn màn",
+          "hanzi": "很慢",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "she would",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to Song Yuan",
+          "target": "tóng sòng yuǎn",
+          "hanzi": "同宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "explain it",
+          "target": "jiǎngqīngchǔ",
+          "hanzi": "讲清楚",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "only",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "following",
+          "target": "zǒu",
+          "hanzi": "走",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "had practiced",
+          "target": "liàn guò de",
+          "hanzi": "练过的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a retreat",
+          "target": "tuìlù",
+          "hanzi": "退路",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "with no exchange",
+          "target": "bú jiè xìng",
+          "hanzi": "不借性",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "and no",
+          "target": "yě búràng",
+          "hanzi": "也不让",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "visitor",
+          "target": "wàitou lái de rén",
+          "hanzi": "外头来的人",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "suddenly",
+          "target": "hūrán",
+          "hanzi": "忽然",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "something",
+          "target": "ná shénme",
+          "hanzi": "拿什么",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "on her body",
+          "target": "wǎng zìjǐ shēnshàng",
+          "hanzi": "往自己身上",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "trying",
+          "target": "zhāohū",
+          "hanzi": "招呼",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán méiyǒu lìjí xiě , shuō zhè réng suàn yǎnliàn , yào wèn sòng yuǎn kěnbukěn kànzhe , táng ruì shuōhǎo , zìjǐ yě méi dǎsuàn zài láng xià xiānyǎn gěi dàjiā kàn .",
+      "english": "The clerk did not write it down at once, saying this still counted as a demonstration and she must ask whether Song Yuan would supervise; Tang Rui agreed, having no intention of giving everyone a preview in the corridor herself.",
+      "hanzi": "办事员没有立即写，说这仍算演练，要问宋远肯不肯看着，唐芮说好，自己也没打算在廊下先演给大家看。\n",
+      "alignment": [
+        {
+          "english": "The clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "did not",
+          "target": "méiyǒu",
+          "hanzi": "没有",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "at once",
+          "target": "lìjí",
+          "hanzi": "立即",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "write it down",
+          "target": "xiě",
+          "hanzi": "写",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "saying",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "this",
+          "target": "zhè",
+          "hanzi": "这",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "still",
+          "target": "réng",
+          "hanzi": "仍",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "counted as",
+          "target": "suàn",
+          "hanzi": "算",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a demonstration",
+          "target": "yǎnliàn",
+          "hanzi": "演练",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "she must ask",
+          "target": "yào wèn",
+          "hanzi": "要问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Song Yuan",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "whether",
+          "target": "kěnbukěn",
+          "hanzi": "肯不肯",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "supervise",
+          "target": "kànzhe",
+          "hanzi": "看着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "agreed",
+          "target": "shuōhǎo",
+          "hanzi": "说好",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "herself",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "having no intention",
+          "target": "yě méi dǎsuàn",
+          "hanzi": "也没打算",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "in the corridor",
+          "target": "zài láng xià",
+          "hanzi": "在廊下",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a preview",
+          "target": "xiānyǎn",
+          "hanzi": "先演",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "of giving everyone",
+          "target": "gěi dàjiā kàn",
+          "hanzi": "给大家看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "wǔfàn qián tǎ wéi zài dào piān tīng , sòng yuǎn zhèng tóng liáng jiàoxí kàn nà zhāng gǎiguò de zhǐ , táng ruì zuòzài ménbiān , jiǎo biān méiyǒu mùxiá , yě méi jiāng xiūlǐ de tiě nálái chōngshù .",
+      "english": "When Tavi returned to the side hall before lunch, Song Yuan and Instructor Liang were examining the amended sheet; Tang Rui sat by the door, without a wooden case at her feet or iron awaiting repair brought along to make up a display.",
+      "hanzi": "午饭前塔维再到偏厅，宋远正同梁教习看那张改过的纸，唐芮坐在门边，脚边没有木匣，也没将修理的铁拿来充数。\n",
+      "alignment": [
+        {
+          "english": "before lunch",
+          "target": "wǔfàn qián",
+          "hanzi": "午饭前",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "returned to",
+          "target": "zài dào",
+          "hanzi": "再到",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the side hall",
+          "target": "piān tīng",
+          "hanzi": "偏厅",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Song Yuan",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "and",
+          "target": "zhèng tóng",
+          "hanzi": "正同",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Instructor Liang",
+          "target": "liáng jiàoxí",
+          "hanzi": "梁教习",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "were examining",
+          "target": "kàn",
+          "hanzi": "看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the",
+          "target": "nà zhāng",
+          "hanzi": "那张",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "amended",
+          "target": "gǎiguò de",
+          "hanzi": "改过的",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "sheet",
+          "target": "zhǐ",
+          "hanzi": "纸",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "sat",
+          "target": "zuòzài",
+          "hanzi": "坐在",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "by the door",
+          "target": "ménbiān",
+          "hanzi": "门边",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "at her feet",
+          "target": "jiǎo biān",
+          "hanzi": "脚边",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "without",
+          "target": "méiyǒu",
+          "hanzi": "没有",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a wooden case",
+          "target": "mùxiá",
+          "hanzi": "木匣",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "or",
+          "target": "yě méi",
+          "hanzi": "也没",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "iron awaiting repair",
+          "target": "jiāng xiūlǐ de tiě",
+          "hanzi": "将修理的铁",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "brought along",
+          "target": "nálái",
+          "hanzi": "拿来",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "to make up a display",
+          "target": "chōngshù",
+          "hanzi": "充数",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "sòng yuǎn wèn tā yào shǒu rén háishì shǒu dìfāng , tā shuō xiǎng ràng rén kànjiàn tuì kāi yǐhòu lù zài nǎlǐ , ruò zhǐ qiáo mùtiáo pèng méi pèngdào , jiǎng bù chū zìjǐ nàrì xiān zhǎo de shì shénme .",
+      "english": "Song Yuan asked whether she meant to defend a person or a place; she said she wanted people to see where a route lay after retreating, since watching only whether the sticks touched would not explain what she had looked for first that day.",
+      "hanzi": "宋远问她要守人还是守地方，她说想让人看见退开以后路在哪里，若只瞧木条碰没碰到，讲不出自己那日先找的是什么。\n",
+      "alignment": [
+        {
+          "english": "Song Yuan",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "meant to defend",
+          "target": "yào",
+          "hanzi": "要",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a person",
+          "target": "shǒu rén",
+          "hanzi": "守人",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "or",
+          "target": "háishì",
+          "hanzi": "还是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a place",
+          "target": "shǒu dìfāng",
+          "hanzi": "守地方",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "she said",
+          "target": "tā shuō",
+          "hanzi": "她说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she wanted",
+          "target": "xiǎng",
+          "hanzi": "想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "people",
+          "target": "ràng rén",
+          "hanzi": "让人",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to see",
+          "target": "kànjiàn",
+          "hanzi": "看见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "after retreating",
+          "target": "tuì kāi yǐhòu",
+          "hanzi": "退开以后",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a route",
+          "target": "lù",
+          "hanzi": "路",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "where",
+          "target": "zài nǎlǐ",
+          "hanzi": "在哪里",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "since",
+          "target": "ruò",
+          "hanzi": "若",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "only",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "watching",
+          "target": "qiáo",
+          "hanzi": "瞧",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the sticks",
+          "target": "mùtiáo",
+          "hanzi": "木条",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "touched",
+          "target": "pèng méi pèngdào",
+          "hanzi": "碰没碰到",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "would not explain",
+          "target": "jiǎng bù chū",
+          "hanzi": "讲不出",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "that day",
+          "target": "nàrì",
+          "hanzi": "那日",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "had looked for",
+          "target": "zhǎo de",
+          "hanzi": "找的",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "what",
+          "target": "shì shénme",
+          "hanzi": "是什么",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "liáng jiàoxí nábǐ zài zhǐbiān diǎn le yíxià , shuō kěyǐ liúchū yíduàn zhílù , kě yào cóngtóu jiāng màn , kōng mù , bú pèng rén shuō gěi lái de rén tīng , bié dào rén jǐmǎn le cái bǔ .",
+      "english": "Instructor Liang tapped the paper's edge with his pen and said they could leave a straight lane, but they must explain to visitors from the start: slow, empty wood, no touching people; do not add that once the place is packed.",
+      "hanzi": "梁教习拿笔在纸边点了一下，说可以留出一段直路，可要从头将慢、空木、不碰人说给来的人听，别到人挤满了才补。\n",
+      "alignment": [
+        {
+          "english": "Instructor Liang",
+          "target": "liáng jiàoxí",
+          "hanzi": "梁教习",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "with his pen",
+          "target": "nábǐ",
+          "hanzi": "拿笔",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "the paper's edge",
+          "target": "zài zhǐbiān",
+          "hanzi": "在纸边",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "tapped",
+          "target": "diǎn le yíxià",
+          "hanzi": "点了一下",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "they could",
+          "target": "kěyǐ",
+          "hanzi": "可以",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "leave",
+          "target": "liúchū",
+          "hanzi": "留出",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "a",
+          "target": "yíduàn",
+          "hanzi": "一段",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "straight lane",
+          "target": "zhílù",
+          "hanzi": "直路",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "but",
+          "target": "kě",
+          "hanzi": "可",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "must",
+          "target": "yào",
+          "hanzi": "要",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "from the start",
+          "target": "cóngtóu",
+          "hanzi": "从头",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "slow",
+          "target": "jiāng màn",
+          "hanzi": "将慢",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "empty wood",
+          "target": "kōng mù",
+          "hanzi": "空木",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "no touching people",
+          "target": "bú pèng rén",
+          "hanzi": "不碰人",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "explain to",
+          "target": "shuō gěi",
+          "hanzi": "说给",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "visitors",
+          "target": "lái de rén tīng",
+          "hanzi": "来的人听",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "do not",
+          "target": "bié",
+          "hanzi": "别",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "once the place is packed",
+          "target": "dào rén jǐmǎn le",
+          "hanzi": "到人挤满了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "add that",
+          "target": "cái bǔ",
+          "hanzi": "才补",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán yuán xiǎng bǎ xuéyuán jiǎngshù tóng duìliàn jiā zhe pái , tīngjiàn háiyào téng dìfāng , zhòu zhe méi suànle yíbiàn shíchén , wèn néng bunéng jiàoxí xiānyǎn , xiē guò yǐhòu zài lún dào táng ruì .",
+      "english": "The clerk had wanted to alternate student accounts with sparring; hearing they needed space too, she frowned over the timing and asked whether the instructors could go first, with Tang Rui's turn after a break.",
+      "hanzi": "办事员原想把学员讲述同对练夹着排，听见还要腾地方，皱着眉算了一遍时辰，问能不能教习先演，歇过以后再轮到唐芮。\n",
+      "alignment": [
+        {
+          "english": "The clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "had wanted",
+          "target": "yuán xiǎng",
+          "hanzi": "原想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "student",
+          "target": "bǎ xuéyuán",
+          "hanzi": "把学员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "accounts",
+          "target": "jiǎngshù",
+          "hanzi": "讲述",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "with",
+          "target": "tóng",
+          "hanzi": "同",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "sparring",
+          "target": "duìliàn",
+          "hanzi": "对练",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "to alternate",
+          "target": "jiā zhe pái",
+          "hanzi": "夹着排",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "hearing",
+          "target": "tīngjiàn",
+          "hanzi": "听见",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "they needed",
+          "target": "háiyào",
+          "hanzi": "还要",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "space too",
+          "target": "téng dìfāng",
+          "hanzi": "腾地方",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "she frowned",
+          "target": "zhòu zhe méi",
+          "hanzi": "皱着眉",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "over",
+          "target": "suànle yíbiàn",
+          "hanzi": "算了一遍",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "the timing",
+          "target": "shíchén",
+          "hanzi": "时辰",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "whether",
+          "target": "néng bunéng",
+          "hanzi": "能不能",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the instructors",
+          "target": "jiàoxí",
+          "hanzi": "教习",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "could go first",
+          "target": "xiānyǎn",
+          "hanzi": "先演",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "after a break",
+          "target": "xiē guò yǐhòu",
+          "hanzi": "歇过以后",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "turn",
+          "target": "zài lún dào",
+          "hanzi": "再轮到",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tang Rui's",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        }
+      ]
+    },
+    {
+      "target": "táng ruì shuō kěyǐ , què wèn ruò qiánmiàn wǎn le , shìbushì biàn jiào zìjǐ zǒu kuài xiē , tā zhèhuí méiyǒu mǎshàng dá , liáng jiàoxí xiān shuō bù zǒu kuài , shǎoshuōliǎngjù zìjǐ de biànshì .",
+      "english": "Tang Rui agreed, but asked whether a delay earlier would mean telling her to move faster; this time the clerk did not answer at once, and Instructor Liang said first that she would not speed up—he could cut a couple of his own remarks.",
+      "hanzi": "唐芮说可以，却问若前面晚了，是不是便叫自己走快些，她这回没有马上答，梁教习先说不走快，少说两句自己的便是。\n",
+      "alignment": [
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "agreed",
+          "target": "shuō kěyǐ",
+          "hanzi": "说可以",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "but",
+          "target": "què",
+          "hanzi": "却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a delay earlier",
+          "target": "ruò qiánmiàn wǎn le",
+          "hanzi": "若前面晚了",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "whether",
+          "target": "shìbushì",
+          "hanzi": "是不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "would mean telling",
+          "target": "biàn jiào",
+          "hanzi": "便叫",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "her",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to move faster",
+          "target": "zǒu kuài xiē",
+          "hanzi": "走快些",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "this time the clerk",
+          "target": "tā zhèhuí",
+          "hanzi": "她这回",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "did not",
+          "target": "méiyǒu",
+          "hanzi": "没有",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "at once",
+          "target": "mǎshàng",
+          "hanzi": "马上",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "answer",
+          "target": "dá",
+          "hanzi": "答",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Instructor Liang",
+          "target": "liáng jiàoxí",
+          "hanzi": "梁教习",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "that she would not speed up",
+          "target": "bù zǒu kuài",
+          "hanzi": "不走快",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he could cut a couple",
+          "target": "shǎoshuōliǎngjù",
+          "hanzi": "少说两句",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "of his own",
+          "target": "zìjǐ de",
+          "hanzi": "自己的",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "remarks",
+          "target": "biànshì",
+          "hanzi": "便是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "sòng yuǎn kàn tā , wèn shǎoshuōliǎngjù xíngbùxíng , liáng jiàoxí jiāng bǐ fàngxià , shuō bùxíng , biàn shǎo yǎn yìhuí , biétì zìjǐ bǎ huà yě shěng méi le .",
+      "english": "Song Yuan looked at him and asked whether cutting a couple of remarks was possible; Instructor Liang put down his pen and said if it was not, they could do one fewer bout, rather than have his words cut out for him too.",
+      "hanzi": "宋远看他，问少说两句行不行，梁教习将笔放下，说不行，便少演一回，别替自己把话也省没了。\n",
+      "alignment": [
+        {
+          "english": "Song Yuan",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "looked at him",
+          "target": "kàn tā",
+          "hanzi": "看他",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "cutting a couple of remarks",
+          "target": "shǎoshuōliǎngjù",
+          "hanzi": "少说两句",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "whether",
+          "target": "xíngbùxíng",
+          "hanzi": "行不行",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "Instructor Liang",
+          "target": "liáng jiàoxí",
+          "hanzi": "梁教习",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "his pen",
+          "target": "jiāng bǐ",
+          "hanzi": "将笔",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "put down",
+          "target": "fàngxià",
+          "hanzi": "放下",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "if it was not",
+          "target": "bùxíng",
+          "hanzi": "不行",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "they could",
+          "target": "biàn",
+          "hanzi": "便",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "do",
+          "target": "shǎo yǎn",
+          "hanzi": "少演",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "one",
+          "target": "yìhuí",
+          "hanzi": "一回",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "rather than",
+          "target": "bié",
+          "hanzi": "别",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "for him",
+          "target": "tì zìjǐ",
+          "hanzi": "替自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "his words",
+          "target": "bǎ huà",
+          "hanzi": "把话",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "too",
+          "target": "yě",
+          "hanzi": "也",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "cut out",
+          "target": "shěng méi le",
+          "hanzi": "省没了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "wūlǐ de rén dōu xiào le yíxià , bànshìyuán cái jiāng liǎngduàn fēnkāi xiě , méiyǒu bǎ zhǐbiān liúbái de dìfāng yě sāimǎn míngzì .",
+      "english": "Everyone in the room laughed briefly, and only then did the clerk write the two parts separately; she did not fill the blank margin with more names.",
+      "hanzi": "屋里的人都笑了一下，办事员才将两段分开写，没有把纸边留白的地方也塞满名字。\n",
+      "alignment": [
+        {
+          "english": "Everyone in the room",
+          "target": "wūlǐ de rén dōu",
+          "hanzi": "屋里的人都",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "laughed",
+          "target": "xiào le",
+          "hanzi": "笑了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "briefly",
+          "target": "yíxià",
+          "hanzi": "一下",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "only then",
+          "target": "cái",
+          "hanzi": "才",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the two parts",
+          "target": "jiāng liǎngduàn",
+          "hanzi": "将两段",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "separately",
+          "target": "fēnkāi",
+          "hanzi": "分开",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "write",
+          "target": "xiě",
+          "hanzi": "写",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she did not",
+          "target": "méiyǒu bǎ",
+          "hanzi": "没有把",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "margin",
+          "target": "zhǐbiān",
+          "hanzi": "纸边",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "the blank",
+          "target": "liúbái de dìfāng",
+          "hanzi": "留白的地方",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "more",
+          "target": "yě",
+          "hanzi": "也",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "fill",
+          "target": "sāimǎn",
+          "hanzi": "塞满",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "names",
+          "target": "míngzì",
+          "hanzi": "名字",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    },
+    {
+      "target": "tā zhuǎnxiàng tǎ wéi , wèn tā yě shì lái bàomíng jiǎngshù me , tā yáotóu , xiān shuō zìjǐ hái zuò zhe liàn , méi tóng rén dǎ guò , zuórì zhǐ rèn guò yìshēng hégài .",
+      "english": "She turned to Tavi and asked whether he was signing up to speak too; he shook his head and first explained that he still practiced seated, had not fought anyone, and yesterday had only recognized a closing lid.",
+      "hanzi": "她转向塔维，问他也是来报名讲述么，他摇头，先说自己还坐着练，没同人打过，昨日只认过一声合盖。\n",
+      "alignment": [
+        {
+          "english": "She",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "turned to",
+          "target": "zhuǎnxiàng",
+          "hanzi": "转向",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "tā",
+          "hanzi": "他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "too",
+          "target": "yě shì",
+          "hanzi": "也是",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "was signing up",
+          "target": "lái bàomíng",
+          "hanzi": "来报名",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "to speak",
+          "target": "jiǎngshù",
+          "hanzi": "讲述",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "whether",
+          "target": "me",
+          "hanzi": "么",
+          "category": "particle",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "tā",
+          "hanzi": "他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "shook his head",
+          "target": "yáotóu",
+          "hanzi": "摇头",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "explained that",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "still",
+          "target": "hái",
+          "hanzi": "还",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "seated",
+          "target": "zuò zhe",
+          "hanzi": "坐着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "practiced",
+          "target": "liàn",
+          "hanzi": "练",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "had not fought anyone",
+          "target": "méi tóng rén dǎ guò",
+          "hanzi": "没同人打过",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "yesterday",
+          "target": "zuórì",
+          "hanzi": "昨日",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "only",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "recognized",
+          "target": "rèn guò",
+          "hanzi": "认过",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "a",
+          "target": "yìshēng",
+          "hanzi": "一声",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "closing lid",
+          "target": "hégài",
+          "hanzi": "合盖",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "tā shuō kěyǐ zhǐ jiǎngxué dào nǎér , tǎ wéi kàn xiàng liǎngwèi jiàoxí , sòng yuǎn què méi tì tā dāying , wèn tā zìjǐ yuànbuyuànyì .",
+      "english": "She said he could just talk about how far he had learned; Tavi looked at both instructors, but Song Yuan did not agree on his behalf and asked whether he wanted to himself.",
+      "hanzi": "她说可以只讲学到哪儿，塔维看向两位教习，宋远却没替他答应，问他自己愿不愿意。\n",
+      "alignment": [
+        {
+          "english": "She",
+          "target": "tā",
+          "hanzi": "她",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he could",
+          "target": "kěyǐ",
+          "hanzi": "可以",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "just",
+          "target": "zhǐ",
+          "hanzi": "只",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "talk about",
+          "target": "jiǎng",
+          "hanzi": "讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "how far he had learned",
+          "target": "xué dào nǎér",
+          "hanzi": "学到哪儿",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "looked at",
+          "target": "kàn xiàng",
+          "hanzi": "看向",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "both",
+          "target": "liǎngwèi",
+          "hanzi": "两位",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "instructors",
+          "target": "jiàoxí",
+          "hanzi": "教习",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "Song Yuan",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "but",
+          "target": "què",
+          "hanzi": "却",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "did not",
+          "target": "méi",
+          "hanzi": "没",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "on his behalf",
+          "target": "tì tā",
+          "hanzi": "替他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "agree",
+          "target": "dāying",
+          "hanzi": "答应",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "tā",
+          "hanzi": "他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "himself",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "whether",
+          "target": "yuànbuyuànyì",
+          "hanzi": "愿不愿意",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        }
+      ]
+    },
+    {
+      "target": "tā yuán xiǎng shuō yuànyì , hūrán xiǎngqǐ zìjǐ zuórì hái xiǎng cóng yìshēng hégài wèn dào zhàn zhe liàn , zuìhòu shuō zhèhuí xiān kàn , ruò yào jiǎng , zìjǐ xiǎng xiān bǎ yàoshuō shénme xiě qīng .",
+      "english": "He had meant to agree, then suddenly remembered how yesterday he had wanted to go from a closing lid to asking about standing practice; in the end he said he would watch this time, and if he spoke, he wanted to write out what to say first.",
+      "hanzi": "他原想说愿意，忽然想起自己昨日还想从一声合盖问到站着练，最后说这回先看，若要讲，自己想先把要说什么写清。\n",
+      "alignment": [
+        {
+          "english": "He",
+          "target": "tā",
+          "hanzi": "他",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "had meant",
+          "target": "yuán xiǎng",
+          "hanzi": "原想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to agree",
+          "target": "shuō yuànyì",
+          "hanzi": "说愿意",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "suddenly",
+          "target": "hūrán",
+          "hanzi": "忽然",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "remembered",
+          "target": "xiǎngqǐ",
+          "hanzi": "想起",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "he",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "yesterday",
+          "target": "zuórì",
+          "hanzi": "昨日",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "had wanted",
+          "target": "hái xiǎng",
+          "hanzi": "还想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "from",
+          "target": "cóng",
+          "hanzi": "从",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a",
+          "target": "yìshēng",
+          "hanzi": "一声",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "closing lid",
+          "target": "hégài",
+          "hanzi": "合盖",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "to asking about",
+          "target": "wèn dào",
+          "hanzi": "问到",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "standing practice",
+          "target": "zhàn zhe liàn",
+          "hanzi": "站着练",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "in the end",
+          "target": "zuìhòu",
+          "hanzi": "最后",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "said",
+          "target": "shuō",
+          "hanzi": "说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "this time",
+          "target": "zhèhuí",
+          "hanzi": "这回",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "he would watch",
+          "target": "xiān kàn",
+          "hanzi": "先看",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "if",
+          "target": "ruò",
+          "hanzi": "若",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he spoke",
+          "target": "yào jiǎng",
+          "hanzi": "要讲",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wanted",
+          "target": "xiǎng",
+          "hanzi": "想",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "first",
+          "target": "xiān",
+          "hanzi": "先",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "what to say",
+          "target": "bǎ yàoshuō shénme",
+          "hanzi": "把要说什么",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "to write out",
+          "target": "xiě qīng",
+          "hanzi": "写清",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        }
+      ]
+    },
+    {
+      "target": "bànshìyuán diǎntóu , méiyǒu bǎ tā de míngzì tiān shàng , yòu wèn dèngzi fàng nǎlǐ , tǎ wéi zhǐ le shéng wài píngdì de yíchù , děng sòng yuǎn shuō néng fàng , cái jiāng nà zhī qīng dèng shùnzhe píngdì nuó guòqù .",
+      "english": "The clerk nodded without adding his name and asked where the stool should go; Tavi pointed to a level spot outside the rope, waited for Song Yuan's agreement, then moved the light stool there along level ground.",
+      "hanzi": "办事员点头，没有把他的名字添上，又问凳子放哪里，塔维指了绳外平地的一处，等宋远说能放，才将那只轻凳顺着平地挪过去。\n",
+      "alignment": [
+        {
+          "english": "The clerk",
+          "target": "bànshìyuán",
+          "hanzi": "办事员",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "nodded",
+          "target": "diǎntóu",
+          "hanzi": "点头",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "without",
+          "target": "méiyǒu",
+          "hanzi": "没有",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "his",
+          "target": "bǎ tā de",
+          "hanzi": "把他的",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "name",
+          "target": "míngzì",
+          "hanzi": "名字",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "adding",
+          "target": "tiān shàng",
+          "hanzi": "添上",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "and asked",
+          "target": "yòu wèn",
+          "hanzi": "又问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the stool",
+          "target": "dèngzi",
+          "hanzi": "凳子",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "where",
+          "target": "fàng nǎlǐ",
+          "hanzi": "放哪里",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Tavi",
+          "target": "tǎ wéi",
+          "hanzi": "塔维",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "pointed",
+          "target": "zhǐ le",
+          "hanzi": "指了",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "outside the rope",
+          "target": "shéng wài",
+          "hanzi": "绳外",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "level spot",
+          "target": "píngdì de",
+          "hanzi": "平地的",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "a",
+          "target": "yíchù",
+          "hanzi": "一处",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "waited for",
+          "target": "děng",
+          "hanzi": "等",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "Song Yuan's",
+          "target": "sòng yuǎn",
+          "hanzi": "宋远",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "agreement",
+          "target": "shuō néng fàng",
+          "hanzi": "说能放",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "then",
+          "target": "cái",
+          "hanzi": "才",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "the",
+          "target": "jiāng nà zhī",
+          "hanzi": "将那只",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "light",
+          "target": "qīng",
+          "hanzi": "轻",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "stool",
+          "target": "dèng",
+          "hanzi": "凳",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "along level ground",
+          "target": "shùnzhe píngdì",
+          "hanzi": "顺着平地",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "moved",
+          "target": "nuó guòqù",
+          "hanzi": "挪过去",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        }
+      ]
+    },
+    {
+      "target": "táng ruì zhàn qǐlái tì tā ràng mén , chūménshí dīshēng wèn shìbushì pà shuōcuò , tā shuō yǒu yìdiǎn , tā shuō zìjǐ yě shì , suíhòu qù zhǎokōng mùtiáo , méiyǒu jiào tā gēnzhe zhèngmíng búpà .",
+      "english": "Tang Rui stood to let him through the door and quietly asked as they left whether he was afraid of saying something wrong; he said a little, and she said she was too, then went to find empty wooden strips without asking him to come and prove he was not afraid.",
+      "hanzi": "唐芮站起来替他让门，出门时低声问是不是怕说错，他说有一点，她说自己也是，随后去找空木条，没有叫他跟着证明不怕。\n",
+      "alignment": [
+        {
+          "english": "Tang Rui",
+          "target": "táng ruì",
+          "hanzi": "唐芮",
+          "category": "proper_noun",
+          "is_idiom": false,
+          "frequency_band": null
+        },
+        {
+          "english": "stood",
+          "target": "zhàn qǐlái",
+          "hanzi": "站起来",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to let him through the door",
+          "target": "tì tā ràng mén",
+          "hanzi": "替他让门",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "as they left",
+          "target": "chūménshí",
+          "hanzi": "出门时",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "quietly",
+          "target": "dīshēng",
+          "hanzi": "低声",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "asked",
+          "target": "wèn",
+          "hanzi": "问",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "whether",
+          "target": "shìbushì",
+          "hanzi": "是不是",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "he was afraid",
+          "target": "pà",
+          "hanzi": "怕",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "of saying something wrong",
+          "target": "shuōcuò",
+          "hanzi": "说错",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "he said",
+          "target": "tā shuō",
+          "hanzi": "他说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "a little",
+          "target": "yǒu yìdiǎn",
+          "hanzi": "有一点",
+          "category": "measure_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she said",
+          "target": "tā shuō",
+          "hanzi": "她说",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "she was",
+          "target": "zìjǐ",
+          "hanzi": "自己",
+          "category": "function_word",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "too",
+          "target": "yě shì",
+          "hanzi": "也是",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "then",
+          "target": "suíhòu",
+          "hanzi": "随后",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        },
+        {
+          "english": "went to find",
+          "target": "qù zhǎo",
+          "hanzi": "去找",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "empty",
+          "target": "kōng",
+          "hanzi": "空",
+          "category": "adjective",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "wooden strips",
+          "target": "mùtiáo",
+          "hanzi": "木条",
+          "category": "noun",
+          "is_idiom": false,
+          "frequency_band": "rare"
+        },
+        {
+          "english": "without",
+          "target": "méiyǒu",
+          "hanzi": "没有",
+          "category": "adverb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "asking him",
+          "target": "jiào tā",
+          "hanzi": "叫他",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "to come",
+          "target": "gēnzhe",
+          "hanzi": "跟着",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "uncommon"
+        },
+        {
+          "english": "prove",
+          "target": "zhèngmíng",
+          "hanzi": "证明",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "very_common"
+        },
+        {
+          "english": "he was not afraid",
+          "target": "búpà",
+          "hanzi": "不怕",
+          "category": "verb",
+          "is_idiom": false,
+          "frequency_band": "common"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": "author-agent",
+    "createdAt": "2026-12-06",
+    "model": "Codex (GPT-6)",
+    "synopsis": null,
+    "has_alignment": true,
+    "alignment_complete": true
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-411",
+  "chapter_sha256": "642df772a68edf0a9e5a2c6f4c8f50d23e82f803353db799587762c82e619d0a",
+  "catalog_sha256": "8ba54e5c82f4fe636a414d9a0badc6ef574ab2a85acffcd413d4fca6a41d6153",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-06T02:17:10.648044+00:00",
+  "review": {
+    "editorial": "Separate scene review expanded shared activity and independent concerns, clarified ownership and kept the old model dry; reread revised dialogue, handling and the quieter ending before encoding.",
+    "continuity_or_facts": "Checked recent boat ownership and unlaunched status, existing knee limits, open work questions and money. The new activity is actually performed, with ordinary recovery and no new magic or permissions.",
+    "english_alignment": "Reviewed every English sentence and word span, corrected collisions and contextual readings through the helper, and read phone beginning/middle/end in both scripts plus desktop and a saved single-sentence context. No paid speech requested."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-411-beginning.png",
+      "sha256": "3e557944b47e775fc1d6c8205527cf42a3bcec6170f65c8bfd6ef7e2ceb9c6de",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 17,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-411-middle.png",
+      "sha256": "27183f6d9eae870e63112004f62cbeace2160fa530aad485c6d4efa61c56547a",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 32,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-411-end.png",
+      "sha256": "9a3a61d3f7f90d53b4e32c683912b572b6b481b5e657aa5d93f9dea76bc8a9dd",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    },
+    {
+      "section": "extra",
+      "width": 1100,
+      "pair": 17,
+      "mode": "characters",
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-411-desktop.png",
+      "sha256": "56f2b65677bd165cd6b49c5fedf991c00fbf0768a6015bb509530ec3bf2385f0",
+      "notes": "Actual desktop wrapping and complete sentence-local guide inspected."
+    },
+    {
+      "section": "extra",
+      "width": 390,
+      "pair": 16,
+      "mode": "pinyin",
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-411-saved.png",
+      "sha256": "c8a8710e99ebb65583c542f8594032e77a8ba5bdcff5f8ca55f617252ca261bd",
+      "notes": "Actual word popup displays one full source sentence and faithful English; clicked Save sentence and observed Already saved. Listen/dictation use these same pair boundaries, without triggering speech generation."
+    }
+  ]
+}

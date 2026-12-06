@@ -120,6 +120,38 @@ export function romanizeWithMap(text) {
       while (j < srcChars.length && HAN_CHAR.test(srcChars[j])) j++;
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
+      for (const m of run.matchAll(/胆子/g)) syllables[m.index + 1] = neutralZiSyllable;
+      for (const m of run.matchAll(/便长到该/g)) syllables[m.index + 1] = growingSyllable;
+      // Explicit manner complements and a written line in the stopping exercise.
+      for (const m of run.matchAll(/听得更清楚|推得更远/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/整行圈/g)) syllables[m.index + 1] = tradeSyllable;
+      for (const m of run.matchAll(/只(?=讲述|瞧木条|认过|讲学到)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/自己得留出/g)) syllables[m.index + 2] = obligationSyllable;
+      for (const m of run.matchAll(/挡得住/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=拿第一下)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/数谁多挨/g)) { syllables[m.index] = countSyllable; syllables[m.index + 3] = sufferSyllable; }
+      for (const m of run.matchAll(/挨了一下/g)) syllables[m.index] = sufferSyllable;
+      for (const m of run.matchAll(/打着(?=么|谁)/g)) syllables[m.index + 1] = pinyin("着火", {type:"array",toneType:"symbol"})[0];
+      for (const m of run.matchAll(/就得另看/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/只(?=不想把)/g)) syllables[m.index] = onlySyllable;
+      // Ordinary retreat demonstration: manner complements and explicit obligation.
+      for (const m of run.matchAll(/堵得不许|走得慢|说得太小声|赶得上/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=走早|看木条)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/倒问坏/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/那得学/g)) syllables[m.index + 1] = obligationSyllable;
+      // Public sparring retains restrictive speech, hearing and obligation.
+      for (const m of run.matchAll(/只(?=用自己平日|隔着外头|认这两处)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/听得脸/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/还得有地方/g)) syllables[m.index + 1] = obligationSyllable;
+      // A notice discussion uses restrictive "only", ordinary "still", and slow speech.
+      for (const m of run.matchAll(/只(?=看教习|摆一摆|走自己)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/还想问/g)) syllables[m.index] = pinyin("还有", {type:"array",toneType:"symbol"})[0];
+      for (const m of run.matchAll(/说得很慢/g)) syllables[m.index + 1] = complementSyllable;
+      // A schoolyard outing: restrictive adverbs and complements, not classifiers.
+      for (const m of run.matchAll(/只(?=到小腿|来笑)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/说得很认真|站得最稳/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/倒(?=真能)/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/唯一一条/g)) syllables[m.index + 2] = pinyin("一条", {type:"array",toneType:"symbol"})[0];
       // Street conversation: workmanship, voice volume and healing remain distinct.
       for (const m of run.matchAll(/磨得漂亮|答得太响/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/只(?=听清后头)/g)) syllables[m.index] = onlySyllable;

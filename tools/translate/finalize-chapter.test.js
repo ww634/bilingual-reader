@@ -750,3 +750,37 @@ test('street dialogue distinguishes voice volume, complements and healing',()=>{
  assert.deepEqual(r('声量，测量。','量'),['liàng','liáng']);
  assert.deepEqual(r('手长好，长短。','长'),['zhǎng','cháng']);
 });
+
+test('paper boats retain restrictive, complement and classifier readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只到小腿，只来笑，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('说得很认真，站得最稳，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('倒真能，人跌倒。','倒'),['dào','dǎo']);
+ assert.deepEqual(r('胆子，子女。','子'),['zi','zǐ']);
+});
+test('stopping rehearsal distinguishes manner, written lines and growing',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('听得更清楚，推得更远，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('整行圈，行走。','行'),['háng','xíng']);
+ assert.deepEqual(r('便长到该接住的地方，长短。','长'),['zhǎng','cháng']);
+});
+test('notice conversation retains ordinary still and obligation',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只看教习，只摆一摆，只走自己，只讲述，只瞧木条，只认过，只讲学到，一只手。','只'),Array(7).fill('zhǐ').concat('zhī'));
+ assert.deepEqual(r('还想问，归还。','还'),['hái','huán']);
+ assert.deepEqual(r('说得很慢，自己得留出，得到回答。','得'),['de','děi','dé']);
+});
+test('public sparring keeps hits, counted blows and ability complements distinct',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只用自己平日，只隔着外头，只认这两处，只拿第一下，一只手。','只'),Array(4).fill('zhǐ').concat('zhī'));
+ assert.deepEqual(r('听得脸，挡得住，还得有地方，得到回答。','得'),['de','de','děi','dé']);
+ assert.deepEqual(r('数谁多挨一记，数字。','数'),['shǔ','shù']);
+ assert.deepEqual(r('挨了一下，挨近。','挨'),['ái','āi']);
+ assert.deepEqual(r('打着么，打着谁，看着。','着'),['zháo','zháo','zhe']);
+});
+test('ordinary retreat dialogue retains manner and obligation without changing classifiers',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('堵得不许，走得慢，说得太小声，赶得上，那得学，就得另看，得到回答。','得'),['de','de','de','de','děi','děi','dé']);
+ assert.deepEqual(r('只走早，只看木条，只不想把，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('倒问坏，人跌倒。','倒'),['dào','dǎo']);
+});
