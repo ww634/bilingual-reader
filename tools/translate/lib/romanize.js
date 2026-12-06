@@ -134,6 +134,29 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/打着(?=么|谁)/g)) syllables[m.index + 1] = pinyin("着火", {type:"array",toneType:"symbol"})[0];
       for (const m of run.matchAll(/就得另看/g)) syllables[m.index + 1] = obligationSyllable;
       for (const m of run.matchAll(/只(?=不想把)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/长了声音/g)) syllables[m.index] = growingSyllable;
+      for (const m of run.matchAll(/举得像/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=放到膝前)/g)) syllables[m.index] = onlySyllable;
+      // A repair consultation uses an obligation to wait, not possession.
+      for (const m of run.matchAll(/得等人拆开/g)) syllables[m.index] = obligationSyllable;
+      // Freight-window dialogue: negated collection, manner and obligation.
+      for (const m of run.matchAll(/没收铜片/g)) syllables[m.index] = negativeHaveSyllable;
+      for (const m of run.matchAll(/磨得起毛/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/还得交差/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/只(?=在横线旁|留两栏时间)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/也夹进去/g)) syllables[m.index + 1] = grippingSyllable;
+      // Yard visit: obligation, showing a space, and restrictive arrival.
+      for (const m of run.matchAll(/也得留在/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/看门柱旁/g)) syllables[m.index] = pinyin("看见", {type:"array",toneType:"symbol"})[0];
+      for (const m of run.matchAll(/只(?=来坐一会儿)/g)) syllables[m.index] = onlySyllable;
+      // Standing practice: coughing, reachability, and restrictive adverbs.
+      for (const m of run.matchAll(/咳了一声|会咳的包/g)) syllables[m.index + (m[0].startsWith("会") ? 1 : 0)] = coughSyllable;
+      for (const m of run.matchAll(/只(?=认谁|碰空架)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/够不够得到/g)) syllables[m.index + 3] = complementSyllable;
+      // Clinic conversation: manner complements, paper clipping and a written line.
+      for (const m of run.matchAll(/答得太快/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/夹在画坏/g)) syllables[m.index] = grippingSyllable;
+      for (const m of run.matchAll(/最后那行/g)) syllables[m.index + 3] = tradeSyllable;
       // Ordinary retreat demonstration: manner complements and explicit obligation.
       for (const m of run.matchAll(/堵得不许|走得慢|说得太小声|赶得上/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/只(?=走早|看木条)/g)) syllables[m.index] = onlySyllable;

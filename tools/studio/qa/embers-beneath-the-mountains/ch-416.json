@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-416",
+  "chapter_sha256": "3fb17961cb00f0672f9c259f2c26a6a0d83797d93c2791f33417f6e182c3bb87",
+  "catalog_sha256": "b9822b3867c2b79fe49b3995e0fa0ad20863766789c151d3c0adc980c5eb2725",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-06T11:56:59.068234+00:00",
+  "review": {
+    "editorial": "Separate editorial pass expanded a personal exchange and checked location transitions, recurring symptoms, voice and the ending before encoding. Reread the revised passages for natural pacing.",
+    "continuity_or_facts": "Checked bodily restrictions, correspondence status and the distinction between medical and teaching authority against prior canon. Detailed observations and future planning remain in private notes.",
+    "english_alignment": "Reviewed all English glosses, distinct word spans and contextual pinyin. Phone preview exposed a missing English preposition; repaired through the hash-guarded command, then freshly previewed beginning/middle/end, desktop and Saved sentence. No paid speech."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-416-beginning.png",
+      "sha256": "2cefe388f466b286307541e5a3a72aaf122bb53745eedab2963aa01d63be6dfa",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 15,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-416-middle.png",
+      "sha256": "154b3bbc0577e76802bd7ccbecb72e298c27cafa3973ed639f96576e2aeaf3f8",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 29,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-416-end.png",
+      "sha256": "93ff4ac2cf5ccecac392044765cef8803766fa37e8a61020dead94a9763b1ecb",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    },
+    {
+      "section": "extra",
+      "width": 1100,
+      "pair": 15,
+      "mode": "characters",
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-416-desktop.png",
+      "sha256": "1059f90db77f407c2b4ec4ff329b5e6827699309b5cf20327fa32dfd89f9a709",
+      "notes": "Actual desktop wrapping and corrected local English guide inspected."
+    },
+    {
+      "section": "extra",
+      "width": 390,
+      "pair": 4,
+      "mode": "characters",
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-416-saved.png",
+      "sha256": "ceae78c686502e426bfe9823343292353e2b50aa0f20615f53f6ab6ccbb22598",
+      "notes": "Opened single complete question with matching source and English; clicked Save sentence and observed Saved. These pair boundaries also drive dictation and Listen, without generating paid speech."
+    }
+  ]
+}

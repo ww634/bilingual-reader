@@ -784,3 +784,30 @@ test('ordinary retreat dialogue retains manner and obligation without changing c
  assert.deepEqual(r('只走早，只看木条，只不想把，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
  assert.deepEqual(r('倒问坏，人跌倒。','倒'),['dào','dǎo']);
 });
+
+test('clinic and supported standing retain complement, line and growth readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('答得太快，举得像，够不够得到，得到回答。','得'),['de','de','de','dé']);
+ assert.deepEqual(r('夹在画坏的那页，夹袄。','夹'),['jiā','jiá']);
+ assert.deepEqual(r('最后那行，行走。','行'),['háng','xíng']);
+ assert.deepEqual(r('长了声音，长短。','长'),['zhǎng','cháng']);
+ assert.deepEqual(r('咳了一声，会咳的包。','咳'),['ké','ké']);
+ assert.deepEqual(r('只放到膝前，只认谁，只碰空架，一只手。','只'),['zhǐ','zhǐ','zhǐ','zhī']);
+});
+test('yard language distinguishes obligation and showing from guarding',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('也得留在门外，得到回答。','得'),['děi','dé']);
+ assert.deepEqual(r('看门柱旁，看门人。','看'),['kàn','kān']);
+ assert.deepEqual(r('只来坐一会儿，一只手。','只'),['zhǐ','zhī']);
+});
+test('freight dialogue retains negated collection, gripping and manner',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('没收铜片，没收财产。','没'),['méi','mò']);
+ assert.deepEqual(r('磨得起毛，还得交差，得到回答。','得'),['de','děi','dé']);
+ assert.deepEqual(r('只在横线旁，只留两栏时间，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('也夹进去，夹袄。','夹'),['jiā','jiá']);
+});
+test('repair consultation distinguishes having to wait from obtaining',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('得等人拆开，得到回答。','得'),['děi','dé']);
+});
