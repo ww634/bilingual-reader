@@ -811,3 +811,31 @@ test('repair consultation distinguishes having to wait from obtaining',()=>{
  const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
  assert.deepEqual(r('得等人拆开，得到回答。','得'),['děi','dé']);
 });
+
+test('workshop dialogue distinguishes finding, manner, restriction and obligation',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('找着米拉时，看着。','着'),['zháo','zhe']);
+ assert.deepEqual(r('说得重，放得歪，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('只画成，只讲自己看见，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('还得转肩，得到回答。','得'),['děi','dé']);
+});
+test('standing release and professional report retain contextual readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('只离裸面一点，只受托看旧伤，一只手。','只'),['zhǐ','zhǐ','zhī']);
+ assert.deepEqual(r('就得回来收，得到回答。','得'),['děi','dé']);
+ assert.deepEqual(r('大得多，拎得威风，得到回答。','得'),['de','de','dé']);
+ assert.deepEqual(r('把册子还给他，还在。','还'),['huán','hái']);
+});
+test('blocking dialogue keeps complements from broad obligation contexts',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('被夹住，夹袄。','夹'),['jiā','jiá']);
+ assert.deepEqual(r('借得硬些，借得更多，笑得将纸折起，得将纸收好，得到回答。','得'),['de','de','de','děi','dé']);
+});
+test('supported grip and letter keep growth, aspect and physical strap readings',()=>{
+ const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
+ assert.deepEqual(r('攥得太紧，还得重新看，得到回答。','得'),['de','děi','dé']);
+ assert.deepEqual(r('只带着空架，一只手。','只'),['zhǐ','zhī']);
+ assert.deepEqual(r('长重了，长短。','长'),['zhǎng','cháng']);
+ assert.deepEqual(r('托着手臂，着火。','着'),['zhe','zháo']);
+ assert.deepEqual(r('勒肩，勒索。','勒'),['lēi','lè']);
+});

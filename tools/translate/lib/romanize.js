@@ -137,6 +137,28 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/长了声音/g)) syllables[m.index] = growingSyllable;
       for (const m of run.matchAll(/举得像/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/只(?=放到膝前)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/还得重新看/g)) syllables[m.index + 1] = obligationSyllable;
+      for (const m of run.matchAll(/只(?=带着空架)/g)) syllables[m.index] = onlySyllable;
+      // Supported lifting and a family letter: complements, growing, aspect and straps.
+      for (const m of run.matchAll(/攥得太紧/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/长重了/g)) syllables[m.index] = growingSyllable;
+      for (const m of run.matchAll(/托着手臂/g)) syllables[m.index + 1] = aspectSyllable;
+      for (const m of run.matchAll(/勒肩/g)) syllables[m.index] = cinchSyllable;
+      // Close blocking: gripping and result/manner complements are not obligations.
+      for (const m of run.matchAll(/被夹住/g)) syllables[m.index + 1] = grippingSyllable;
+      for (const m of run.matchAll(/借得硬些|借得更多|笑得将纸/g)) syllables[m.index + 1] = complementSyllable;
+      // A repair report: size and manner complements, plus restrictive commission scope.
+      for (const m of run.matchAll(/大得多|拎得威风/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=受托看旧伤)/g)) syllables[m.index] = onlySyllable;
+      // A short departure from contact uses restriction and an obligation to return.
+      for (const m of run.matchAll(/只(?=离裸面一点)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/就得回来收/g)) syllables[m.index + 1] = obligationSyllable;
+      // Finding someone uses the achieved-result reading, not the aspect marker.
+      for (const m of run.matchAll(/找着米拉时/g)) syllables[m.index + 1] = pinyin("着火", {type:"array",toneType:"symbol"})[0];
+      // Workshop conversation: manner complements and explicit restriction.
+      for (const m of run.matchAll(/说得重|放得歪/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=画成|讲自己看见)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/还得转肩/g)) syllables[m.index + 1] = obligationSyllable;
       // A repair consultation uses an obligation to wait, not possession.
       for (const m of run.matchAll(/得等人拆开/g)) syllables[m.index] = obligationSyllable;
       // Freight-window dialogue: negated collection, manner and obligation.
@@ -208,7 +230,7 @@ export function romanizeWithMap(text) {
       for (const match of run.matchAll(/没(?=入单)/g)) syllables[match.index] = negativeHaveSyllable;
       for (const match of run.matchAll(/闭着眼/g)) syllables[match.index + 1] = aspectSyllable;
       for (const match of run.matchAll(/一轻一重/g)) syllables[match.index + 3] = heavySyllable;
-      for (const match of run.matchAll(/(?<=把席子|把表|把图|把碗|草图)还(?=给他)/g)) syllables[match.index] = returnSyllable;
+      for (const match of run.matchAll(/(?<=把席子|把表|把图|把碗|把册子|草图)还(?=给他)/g)) syllables[match.index] = returnSyllable;
       // Explicit return obligation and rolled-map classifier; preserve 还有 and book volumes.
       for (const m of run.matchAll(/都得一道还/g)) { syllables[m.index + 1] = obligationSyllable; syllables[m.index + 4] = returnSyllable; }
       for (const m of run.matchAll(/一卷图/g)) syllables[m.index + 1] = rolledSyllable;
@@ -386,7 +408,7 @@ export function romanizeWithMap(text) {
       for (const m of run.matchAll(/只在(?=杜嵘)|只接起/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/(?<=叫他)看护手/g)) syllables[m.index] = pinyin("看见", { type: "array", toneType: "symbol" })[0];
       for (const m of run.matchAll(/打得|留得久/g)) syllables[m.index + 1] = complementSyllable;
-      for (const m of run.matchAll(/得将|(?<=她说)得看/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/(?<!笑)得将|(?<=她说)得看/g)) syllables[m.index] = obligationSyllable;
       for (const m of run.matchAll(/得让另一个知道/g)) syllables[m.index] = obligationSyllable;
       for (const m of run.matchAll(/(?<=当时)只记住|(?<=早课)只拿空|(?<=他)只拿稳|只叫他喝|只照刚才|(?<=仍)只离|(?<=就)只练/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/空着(?=的地方)/g)) syllables[m.index] = vacateSyllable;

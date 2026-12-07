@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "book_id": "embers-beneath-the-mountains",
+  "chapter_id": "ch-421",
+  "chapter_sha256": "4762e730beb2ed7ca0c9eced2fbd1aa3414b6e64219976e693b1d04e19fdb415",
+  "catalog_sha256": "d47890c2d68d19a9c36f08607c7860bb86b39813500707925c5ad6f4bcdd263a",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-07T13:17:43.417202+00:00",
+  "review": {
+    "editorial": "Separate full reread clarified two physical actions and checked pacing, dialogue voices and the transition from the previous chapter before encoding. Reread the revised scene, keeping each friend’s independent purpose intact.",
+    "continuity_or_facts": "Checked chronology, existing work status, limitations, possessions and what each speaker has actually been told. Distinguished completed work from proposals and retained the established constraints; detailed continuity notes remain private.",
+    "english_alignment": "Reviewed every local English gloss and contextual pinyin. Actual opening preview caught one result-complement reading; repaired through the audited deterministic command, then freshly previewed all samples. Phone scripts, desktop, flagged phrases and saved sentence context are legible."
+  },
+  "warning_resolutions": {
+    "pair-18-chunk-5-coarse": "Retained the eight-character grammatical relative clause describing a hand already reaching. Read its phone page and continuation: its guide remains readable and connected to the separate hand noun, without clipping or paragraph-sized pairing.",
+    "pair-38-chunk-2-coarse": "Retained the seven-character reaching construction as one short action unit. Read at the phone midpoint with the adjacent separate objects and cuff action; the one-word guide wraps clearly, with meaningful English throughout the clause."
+  },
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-421-beginning.png",
+      "sha256": "3870953200487f700dc5d6ef82a1949748337693a72437e07ef36e2e0b953ec3",
+      "notes": "Read pinyin opening at phone width: meaningful English guides, punctuation, wrapping and category colours remain legible."
+    },
+    {
+      "section": "middle",
+      "pair": 37,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-421-middle.png",
+      "sha256": "52ad32a4213a4ad9ee510b1b625846451c1694d6a6e97a6aaec57cb4807d645d",
+      "notes": "Read the character midpoint and its continuation at phone width: sentence-local English remains meaningful and visible, without clipping."
+    },
+    {
+      "section": "end",
+      "pair": 72,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-421-end.png",
+      "sha256": "4516c59ab4fc0f8b6f5cafccfd6222d44d4070d630276f3b5bc9b29f5eda9256",
+      "notes": "Read the ending through its last page continuation: complete source and faithful English remain visible."
+    },
+    {
+      "section": "extra",
+      "pair": 37,
+      "mode": "characters",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-421-desktop.png",
+      "sha256": "fade31e0452a26e7ee6e004e6806739443b8bf7be721c97e8fb32c92e504ae5e",
+      "notes": "Read character midpoint at desktop width: complete English guides, category colours and wrapping remain clear."
+    },
+    {
+      "section": "extra",
+      "pair": 4,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/embers-beneath-the-mountains/ch-421-saved.png",
+      "sha256": "373001ac035ffe430d9a797115a467d762a75a7795e1c702e6471d55705da3b1",
+      "notes": "Tapped a word and saved the displayed short sentence; popup shows this sentence and its matching English alone. Dictation/Listen use these clause-sized source units; no paid speech triggered."
+    }
+  ]
+}
