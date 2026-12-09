@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-4",
+  "chapter_sha256": "e82f4c7fc375943b998b654d1921b4b0f1276f2d4ed3cc3694d1cca895f91b49",
+  "catalog_sha256": "53dce263f9e1cbaa8f1ae59d77e55df1f7ed4423864891580f06f27f89ed9104",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-09T22:17:17.415Z",
+  "review": {
+    "editorial": "Reread and revised the Chinese before encoding. Checked the immediate continuation, staging, dialogue attributions and the transition between spaces.",
+    "continuity_or_facts": "Reconciled positions, props and character knowledge with the prior chapter. Kept each inference distinguishable from the physical evidence.",
+    "english_alignment": "Checked English and contextual pinyin clause by clause. Confirmed the sentence save and dictation grading and inspected the text units used by Listen without generating audio."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-beginning.png",
+      "sha256": "93a8bcebe7976ee704528531591a77217e0472f6e867cca0bf4d8c565a2bb3df",
+      "notes": "Opening dialogue, tone marks and corresponding guides are visible after following Read next from the prior chapter."
+    },
+    {
+      "section": "middle",
+      "pair": 64,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-middle.png",
+      "sha256": "810872fd0a7721a7ee6a1d4660a16d41b6bb853bc97440095701f3dcc83cd759",
+      "notes": "Chinese and its corresponding English remain visible through the phone line breaks, with legible category colours."
+    },
+    {
+      "section": "end",
+      "pair": 128,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-end.png",
+      "sha256": "f3f2aa48956ffba86afb790a7d181c8d13a0d7e15e587af0decd8e5ce97a805c",
+      "notes": "The ending and the final full stop are visible with their English through the last text page."
+    },
+    {
+      "section": "extra",
+      "pair": 64,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-desktop.png",
+      "sha256": "f6e31e118a17d3d8aacc1ca234e86adef66a4ba053e10e39a400f8bbc2e18ef0",
+      "notes": "The central column preserves tone marks and visible English around the transition between narration and dialogue."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-word.png",
+      "sha256": "e756cd28aa3afc2df637ddffb1b48ae68703931608ed32e9572100d5ecfbba8f",
+      "notes": "The tapped term opens the matching local gloss, Chinese characters and contextual sentence."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-4-selection.png",
+      "sha256": "4c9357d8619d4ffc1a6f4d6c6428cf7f19407f6dc406d2e627ea3b2614c0f708",
+      "notes": "The saved indicator appears. Verified that the stored sentence retains its local English and passes the Chinese dictation grader."
+    }
+  ]
+}
