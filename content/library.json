@@ -5160,7 +5160,7 @@
       ]
     },
     {
-      "version": 1,
+      "version": 2,
       "id": "the-covenant",
       "language": "zh",
       "title": {
@@ -5175,7 +5175,7 @@
         "progression fantasy",
         "mystery"
       ],
-      "cover": "books/the-covenant/cover.svg",
+      "cover": "books/the-covenant/cover.jpg",
       "chapters": [
         {
           "id": "ch-1",
@@ -5186,6 +5186,16 @@
             "hanzi": "价码"
           },
           "url": "books/the-covenant/ch-1.json"
+        },
+        {
+          "version": 1,
+          "id": "ch-2",
+          "title": {
+            "target": "kōngshǒu",
+            "english": "Empty-Handed",
+            "hanzi": "空手"
+          },
+          "url": "books/the-covenant/ch-2.json"
         }
       ]
     }

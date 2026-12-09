@@ -71,8 +71,20 @@ test('publication preserves catalog, enforces checkpoint, refuses overwrite, and
  lib=await read(libraryPath); assert.deepEqual(lib.books[1].chapters.map(c=>c.id),['ch-1','ch-2']);
  assert.equal(lib.books[1].chapters[0].version,1);
  assert.equal(await fs.readFile(path.join(dir,'cover.svg'),'utf8'),'<svg>custom</svg>');
+ await put(statePath,{chapters_written:2});
+ lib.books[1].cover='books/test-book/cover.jpg';
+ lib.books[1].version=2;
+ await put(libraryPath,lib);
+ await fs.writeFile(path.join(dir,'cover.jpg'),'custom artwork');
+ await fs.unlink(path.join(dir,'cover.svg'));
+ await finalizeChapter({...args,chapter:3});
+ lib=await read(libraryPath);
+ assert.equal(lib.books[1].cover,'books/test-book/cover.jpg');
+ assert.equal(lib.books[1].version,2);
+ assert.equal(await fs.readFile(path.join(dir,'cover.jpg'),'utf8'),'custom artwork');
+ await assert.rejects(fs.stat(path.join(dir,'cover.svg')),{code:'ENOENT'});
  const lock=path.join(root,'content/.author-finalize.lock'); await fs.writeFile(lock,'active');
- await assert.rejects(finalizeChapter({...args,chapter:3}),{code:'EEXIST'});
+ await assert.rejects(finalizeChapter({...args,chapter:4}),{code:'EEXIST'});
  assert.equal(await fs.readFile(lock,'utf8'),'active');
 });
 
@@ -838,6 +850,10 @@ test('context distinguishes obligation, description, and restriction', () => {
   assert.equal(reading('他冲楼梯口问', '冲'), 'chòng');
   assert.equal(reading('卷帘已经落了地', '卷'), 'juǎn');
   assert.equal(reading('名字倒挺合适', '倒'), 'dào');
+  assert.equal(reading('指尖黄得发亮', '得'), 'de');
+  assert.equal(reading('只托一下', '只'), 'zhǐ');
+  assert.equal(reading('数到三就放手', '数'), 'shǔ');
+  assert.equal(reading('穿皮鞋的人还在咳', '咳'), 'ké');
 });
 
 test('blocking dialogue keeps complements from broad obligation contexts',()=>{

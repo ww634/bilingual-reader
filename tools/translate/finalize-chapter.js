@@ -107,14 +107,18 @@ export async function finalizeChapter({ bookId, chapter, draftPath, model = 'Cod
     const library = await readLibrary(libraryPath);
     const prior = library.books.find(b => b.id === bookId);
     requireThat(!prior?.chapters?.some(c => c.id === chapterJSON.id), 'Catalog already contains this chapter; reconcile before finalizing');
-    upsertBook(library, { id: bookId, language: 'zh', title, author: 'AI generated', synopsis: series.synopsis, genres: series.genres, cover: `books/${bookId}/cover.svg`, chapters: [{ id: chapterJSON.id, version: 1, title: result.title, url: `books/${bookId}/ch-${chapter}.json` }] });
+    const defaultCover = `books/${bookId}/cover.svg`;
+    const cover = prior?.cover || defaultCover;
+    upsertBook(library, { id: bookId, language: 'zh', title, author: 'AI generated', synopsis: series.synopsis, genres: series.genres, cover, chapters: [{ id: chapterJSON.id, version: 1, title: result.title, url: `books/${bookId}/ch-${chapter}.json` }] });
     library.books.find(b => b.id === bookId).chapters.sort((a,b) => Number(a.id.slice(3)) - Number(b.id.slice(3)));
     // Prepare the catalog with the existing writer, then replace atomically.
     // A crash between chapter creation and catalog rename is recoverable:
     // keep the chapter, register it with library helpers, then update state.
     await writeLibrary(temporaryLibrary, library);
-    try { await fs.writeFile(path.join(dir, 'cover.svg'), renderCover({ englishTitle: title.english, targetTitle: title.target }), { flag: 'wx' }); }
-    catch (error) { if (error.code !== 'EEXIST') throw error; }
+    if (cover === defaultCover) {
+      try { await fs.writeFile(path.join(dir, 'cover.svg'), renderCover({ englishTitle: title.english, targetTitle: title.target }), { flag: 'wx' }); }
+      catch (error) { if (error.code !== 'EEXIST') throw error; }
+    }
     await fs.writeFile(temporaryChapter, serialized(chapterJSON));
     // Publish a complete file atomically without replacing any existing file.
     await fs.link(temporaryChapter, output);
