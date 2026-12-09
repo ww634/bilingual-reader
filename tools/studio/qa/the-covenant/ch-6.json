@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-6",
+  "chapter_sha256": "f79886652d27579b0132b42044bf1814160a8c9b3c15b2c6cd2fbbc8c630f323",
+  "catalog_sha256": "6c36f920c6818f9329d41ebf81d5a6acbe35c40ba3b596bc16c6b0ce054506f6",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-09T23:46:57.665Z",
+  "review": {
+    "editorial": "Reread the Chinese before encoding, revised the placement of hands and props, and checked conversational timing against the preceding ending.",
+    "continuity_or_facts": "Reconciled the opening positions, object custody and character knowledge with the prior chapters. Checked that questions do not assert facts the viewpoint character has not verified.",
+    "english_alignment": "Reviewed the English and contextual pinyin clause by clause. Verified the saved question retains the same Chinese and English and passes the dictation grader. Inspected Listen text units without generating audio."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-beginning.png",
+      "sha256": "2ba2f81f892fe83a301ab244dd4aecea99ee0436841ca4c3026dd8ccf8676784",
+      "notes": "The opening question and its English are visible after following Read next. The English continues across wrapped lines without clipping."
+    },
+    {
+      "section": "middle",
+      "pair": 57,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-middle.png",
+      "sha256": "8ecd04a955821d48f1622986c09eb9891a50f13bcbbb941d8d4e81f1896da1f1",
+      "notes": "Character colours and English remain legible through the change from dialogue to observation."
+    },
+    {
+      "section": "end",
+      "pair": 114,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-end.png",
+      "sha256": "32b67a2e8d499869b448598ffdcea5a8c50ec6a5ceecd8f3a3fedff4fc6ca20e",
+      "notes": "The last paragraph continues through its final line with the matching English guide and punctuation visible."
+    },
+    {
+      "section": "extra",
+      "pair": 57,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-desktop.png",
+      "sha256": "274d266393706ed38d6c33181682a50ed47039232e8b7a9d776a1a3755d7e71d",
+      "notes": "The centered column preserves tone marks and English through longer descriptions and quoted text."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-word.png",
+      "sha256": "f131dd620a0a500b6d663fd1a839d6fb6e7a2dbe5b88263f7c18c61061e6bd93",
+      "notes": "The selected term opens its matched meaning with the correct Chinese and surrounding question."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-6-selection.png",
+      "sha256": "7603a2af8dba1ace390cf4d4b7dd8d6d4e2ed35c90f790e41144557da9e7fe4d",
+      "notes": "The local vault retained the full question and its English, and accepted its Chinese in dictation. The reader shows the saved indicator."
+    }
+  ]
+}
