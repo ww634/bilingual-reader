@@ -826,6 +826,20 @@ test('standing release and professional report retain contextual readings',()=>{
  assert.deepEqual(r('大得多，拎得威风，得到回答。','得'),['de','de','dé']);
  assert.deepEqual(r('把册子还给他，还在。','还'),['huán','hái']);
 });
+test('context distinguishes obligation, description, and restriction', () => {
+  const reading = (text, char) => {
+    const map = romanizeWithMap(text);
+    return map.pinyin.slice(...map.spans[map.srcChars.indexOf(char)]);
+  };
+  assert.equal(reading('那得看你说的是哪个儿子', '得'), 'děi');
+  assert.equal(reading('离得远', '得'), 'de');
+  assert.equal(reading('笑得咳嗽', '得'), 'de');
+  assert.equal(reading('只用普通工人', '只'), 'zhǐ');
+  assert.equal(reading('他冲楼梯口问', '冲'), 'chòng');
+  assert.equal(reading('卷帘已经落了地', '卷'), 'juǎn');
+  assert.equal(reading('名字倒挺合适', '倒'), 'dào');
+});
+
 test('blocking dialogue keeps complements from broad obligation contexts',()=>{
  const r=(text,char)=>{const m=romanizeWithMap(text);return m.srcChars.flatMap((c,i)=>c===char?[m.pinyin.slice(...m.spans[i])]:[]);};
  assert.deepEqual(r('被夹住，夹袄。','夹'),['jiā','jiá']);

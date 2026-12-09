@@ -120,6 +120,13 @@ export function romanizeWithMap(text) {
       while (j < srcChars.length && HAN_CHAR.test(srcChars[j])) j++;
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
+      // Resolve polyphones where the sentence makes their grammatical role clear.
+      for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/(?:离得远|笑得咳嗽)/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/只(?=拿环|用普通工人)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/冲(?=楼梯口问)/g)) syllables[m.index] = towardSyllable;
+      for (const m of run.matchAll(/卷(?=帘)/g)) syllables[m.index] = rolledSyllable;
+      for (const m of run.matchAll(/倒(?=挺合适)/g)) syllables[m.index] = pourSyllable;
       for (const m of run.matchAll(/胆子/g)) syllables[m.index + 1] = neutralZiSyllable;
       for (const m of run.matchAll(/便长到该/g)) syllables[m.index + 1] = growingSyllable;
       // Explicit manner complements and a written line in the stopping exercise.

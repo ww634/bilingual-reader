@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-1",
+  "chapter_sha256": "c34d94c415f20dbf5fd894a552f76b939606884d5cbb00436e75d237b9da4b09",
+  "catalog_sha256": "524767a66a01885f12d551f44b4b3eac49067ef9a0d8640a78847c80da5598f8",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-09T15:20:55.663Z",
+  "review": {
+    "editorial": "Reread the Chinese separately before encoding. Revised the setup of the room and equipment, made attention shifts observable and gave the departure enough space to register.",
+    "continuity_or_facts": "Checked custody and position of objects, the order of observations, the time cues and what the viewpoint character could see or infer. The immediate location is fictional.",
+    "english_alignment": "Reviewed the sentence and clause glosses against the fixed Chinese and corrected contextual tones with the deterministic helper. Saved-sentence review verified the joined Chinese and English across the original reader pairs."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-beginning.png",
+      "sha256": "208fb214961a638e76f24891c090de49b486f4227dd63d3b38b32ae1eecd04d7",
+      "notes": "Tone marks, category colours and guide lines are legible beside the opening text, including the wrapped dialogue."
+    },
+    {
+      "section": "middle",
+      "pair": 72,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-middle.png",
+      "sha256": "a9e9edacb42531b122d85a44303323903f255e86378ea9624abb8c49c921807b",
+      "notes": "Character lines wrap cleanly and the corresponding English remains visible through the midpoint."
+    },
+    {
+      "section": "end",
+      "pair": 143,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-end.png",
+      "sha256": "8fc9e12d473de00171699573a9ca4c3d3c5d8079526e5790b4ace3240b66c02d",
+      "notes": "The last lines and their English guides remain in view on the final text page. Dialogue punctuation is visible."
+    },
+    {
+      "section": "extra",
+      "pair": 72,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-desktop.png",
+      "sha256": "5ca61d7fdd565d8fe52135982305610afb22cb55bb78b60653edcd5402282848",
+      "notes": "The centered desktop column keeps tones, category colours and English guides visible together."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-word.png",
+      "sha256": "bd0d2e641d4d51251b0112a6bfbe45292ec506589956f93bfbdbce1869e1ee9c",
+      "notes": "Tapping an aligned word opens the matching English meaning with the correct local phrase in context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-1-selection.png",
+      "sha256": "3b558a0af578c67fb1962d189f2b4f61968effcc2f99d849de280cfcd39d3866",
+      "notes": "The selection toolbar confirms a saved sentence. The local vault record reproduces the Chinese and English for the complete sentence."
+    }
+  ]
+}
