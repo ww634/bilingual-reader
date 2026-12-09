@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-3",
+  "chapter_sha256": "6f49b5376075aa0d721c17b2ce8572a083327285241cbedcf1ce586b15d5040d",
+  "catalog_sha256": "a16ca94416b5294946037baad60dc1eac6fb69d719b1098e421917fe88bcada1",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-09T15:52:17.466Z",
+  "review": {
+    "editorial": "Reread the Chinese separately, revised physical staging and dialogue transitions, and checked the opening directly against the last lines of Chapter 2.",
+    "continuity_or_facts": "Checked object positions and access, order of actions, character knowledge, and what is offered as a claim rather than confirmed evidence.",
+    "english_alignment": "Reviewed the English against the fixed Chinese clause by clause. Verified a saved sentence matches the reader text and passes the dictation grader. Checked the Chinese units used for Listen without generating audio."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-beginning.png",
+      "sha256": "a90457c71ec1b6d86aa20bbda080b252d070b955025ca4faa5dcac56259f490b",
+      "notes": "Opening pinyin tone marks and matching English are visible at phone width, after following Read next from Chapter 2."
+    },
+    {
+      "section": "middle",
+      "pair": 68,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-middle.png",
+      "sha256": "92b39f3baa1e1268672fb9f2764cafedde2d183b37e6f9898cddaa762440be90",
+      "notes": "The Chinese follows the physical actions in order. The corresponding English guides remain visible through the wraps."
+    },
+    {
+      "section": "end",
+      "pair": 136,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-end.png",
+      "sha256": "6173e0bd108a25cfae20cdbe3ac313c69a1130f74b423d6f4826aeda7145c60c",
+      "notes": "The final dialogue and its English wrap onto visible lines, with the final question mark and quotation marks present."
+    },
+    {
+      "section": "extra",
+      "pair": 68,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-desktop.png",
+      "sha256": "e409a9eb663e684d19a63f3b13c58694f01a42bc4225b74f90a4c1a4cdf089f7",
+      "notes": "Tone marks, colours and English guides remain legible in the centered desktop column through longer clause lines."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-word.png",
+      "sha256": "7c4c1ab3bf12e5460bd02d08d8a879ecad3606f4e55160073f8b7de8da2f813a",
+      "notes": "The tapped name opens its correct English meaning alongside the Chinese form, pinyin and sentence context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-3-selection.png",
+      "sha256": "9d70b30c8d21b8f840793ac8eb6a02759c0e2efe19e6e63073ffc6382144470c",
+      "notes": "The selection toolbar confirms the save. The local vault preserves the same Chinese and English sentence and accepts its Chinese in dictation."
+    }
+  ]
+}
