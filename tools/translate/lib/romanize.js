@@ -121,11 +121,12 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
-      for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请|签字)/g)) syllables[m.index] = obligationSyllable;
       for (const m of run.matchAll(/离得远|笑得咳嗽|黄得发亮|走得快|隔得太近|(?<=才)看得见|看得出/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/只(?=拿环|用普通工人|托一下|拿那个环|用指腹|认得旁边)/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/数(?=都没数清|清就放|到[二三])/g)) syllables[m.index] = countSyllable;
       for (const m of run.matchAll(/咳(?=的也是|完|起来)|(?<=在)咳$/g)) syllables[m.index] = coughSyllable;
+      for (const m of run.matchAll(/夹(?=在单子里)/g)) syllables[m.index] = grippingSyllable;
       for (const m of run.matchAll(/找得着/g)) {
         syllables[m.index + 1] = complementSyllable;
         syllables[m.index + 2] = pinyin("着火", { type: "array", toneType: "symbol" })[0];
