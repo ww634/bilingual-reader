@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-7",
+  "chapter_sha256": "1fad0380ac10f3732063ff41305ef8c8c7c8db5f3ce6c05bf009e6bb84156e31",
+  "catalog_sha256": "22ef5b5fc3a6eddc2249815acf5e9658cd2da02b8fda0bbb43e8c17642039d59",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-10T00:04:29.570Z",
+  "review": {
+    "editorial": "Reread the Chinese independently, revised the positioning of people and objects, and checked the opening movement against the prior ending.",
+    "continuity_or_facts": "Verified the timeline, who has each object and what each person actually hears or observes. Distinguished the reported account from direct observations.",
+    "english_alignment": "Checked clause-local English and contextual pinyin. Tested saving the complete opening sentence from a two-clause selection and checked the dictation grader. Inspected Listen text units without generating audio."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-beginning.png",
+      "sha256": "acd0c4928d08ee1a3043029634ed1928124cfc1411573cd81b77949bb0e17afa",
+      "notes": "Opening tones, word colours, punctuation and guide lines remain visible after following Read next."
+    },
+    {
+      "section": "middle",
+      "pair": 58,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-middle.png",
+      "sha256": "2a22a91ce7ea76226b80a87c24930ee23f5b0e5c3d147984dc404c47ba54b426",
+      "notes": "Middle lines keep the Chinese and English readable across breaks between action and speech."
+    },
+    {
+      "section": "end",
+      "pair": 115,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-end.png",
+      "sha256": "e3f8630505d36e6b431d0a8779b2a2164254e855b42e942c40b37f5fb8253ada",
+      "notes": "The closing lines and their English are visible with the final punctuation."
+    },
+    {
+      "section": "extra",
+      "pair": 58,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-desktop.png",
+      "sha256": "a38d44b4afbe53cf91926bdb3f5b1c1ed23fe4efcd42c6aa434a707aa9a3ab6b",
+      "notes": "The centered desktop column preserves tone marks and paired English through wrapped clauses."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-word.png",
+      "sha256": "48bf12181c97075747331ef5446fbbeeb3be78c286d99c3daad9d1a4b820eed9",
+      "notes": "The tapped word opens its correct English meaning and shows the Chinese form and local context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-7-selection.png",
+      "sha256": "0f6e8ce02ee81cd83f2156a64e8b353bf01e8acff17a7e1402398b98b05a68dc",
+      "notes": "The saved indicator appeared, and the local vault preserved the entire sentence and English across both clauses. The Chinese passed dictation grading."
+    }
+  ]
+}
