@@ -121,6 +121,13 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
+      for (const m of run.matchAll(/得(?=把话说清楚)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/回得还挺快/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/(?:够不|见)着(?=地|$)/g)) {
+        syllables[m.index + m[0].length - 1] = pinyin("着火", { type: "array", toneType: "symbol" })[0];
+      }
+      for (const m of run.matchAll(/倒像是手套/g)) syllables[m.index] = pourSyllable;
+      for (const m of run.matchAll(/只回了三个字/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/只(?=设了一个)/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/(?<=冻了)一宿/g)) {
         syllables[m.index + 1] = pinyin("宿", { type: "array", toneType: "symbol", multiple: true }).find(reading => reading === "xiǔ") ?? syllables[m.index + 1];
