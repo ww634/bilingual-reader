@@ -121,6 +121,13 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
+      for (const m of run.matchAll(/只(?=设了一个)/g)) syllables[m.index] = onlySyllable;
+      for (const m of run.matchAll(/(?<=冻了)一宿/g)) {
+        syllables[m.index + 1] = pinyin("宿", { type: "array", toneType: "symbol", multiple: true }).find(reading => reading === "xiǔ") ?? syllables[m.index + 1];
+      }
+      for (const m of run.matchAll(/(?<=一排)长(?=管)/g)) syllables[m.index] = pinyin("长短", { type: "array", toneType: "symbol" })[0];
+      for (const m of run.matchAll(/得(?=去下一家|看裂到|当面结|腾出手|试试水|出门)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/扫得发亮|响得林迟/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请|签字|给你带话|亲手把环|把屏幕)/g)) syllables[m.index] = obligationSyllable;
       for (const m of run.matchAll(/离得远|笑得咳嗽|黄得发亮|走得快|隔得太近|(?<=才)看得见|看得出|看得比看|住得近|硬得能立|端得更歪|起得来吗/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/(?:拿|隔)着(?=手机|手套)/g)) syllables[m.index + 1] = aspectSyllable;

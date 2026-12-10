@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-9",
+  "chapter_sha256": "12d32d2051bbf8f0da7df332a701e7aff948fce797ce2e03df0809d98503de35",
+  "catalog_sha256": "cf5227f787ff9bc51734444cab0e41f29a506bdec68b520624834cbb0c6c1f4c",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-10T08:46:59.624Z",
+  "review": {
+    "editorial": "Reread the draft separately and revised action and dialogue to clarify scene geography, distinct speaking rhythms and the consequences of prior choices.",
+    "continuity_or_facts": "Checked the change of time, custody of recurring objects, and the difference between firsthand observations and statements relayed by another character.",
+    "english_alignment": "Reviewed natural clause boundaries, English meaning and contextual pinyin. Checked the Chinese text units used for Listen, a word lookup and saving the complete opening sentence for dictation."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-beginning.png",
+      "sha256": "6247bac460b12800789d8d8effe93d2a7e8b51417afcabfd0f9670ad46b9fa06",
+      "notes": "Mobile pinyin retains tones, punctuation and paired English through line wraps after Read next."
+    },
+    {
+      "section": "middle",
+      "pair": 78,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-middle.png",
+      "sha256": "f9706d57ceccfa611d0be94e844d81598c998c94de6dba6e40f25e315be99567",
+      "notes": "Mobile characters and their English guides remain legible through wrapped dialogue and narration."
+    },
+    {
+      "section": "end",
+      "pair": 155,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-end.png",
+      "sha256": "fb13617838ed3efcbd82b88e6fd57c24af9c8accdef2d314237991d30a25ea45",
+      "notes": "The closing sentence remains readable, including the final verb and punctuation on the last text line."
+    },
+    {
+      "section": "extra",
+      "pair": 78,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-desktop.png",
+      "sha256": "5eb6b9dee41f2ccc198013a9f8e75d6c3c48e87f6d41f2a85f94b2e95cfbe759",
+      "notes": "Pinyin and English wrap inside the desktop reading column with dialogue punctuation visible."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-word.png",
+      "sha256": "841054ec1d5bb5f453b0a21090ceebef4ae8e4affb5de0dc82d0e8db682d508d",
+      "notes": "Tapping the opening name shows the corresponding characters, English and local context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-9-selection.png",
+      "sha256": "87855f9fe928dfb25d84509ffd82c0945adcdff31039017f17e9dbde251aeab4",
+      "notes": "Long-press and save retain the whole three-clause opening sentence and its gloss. The saved text passes dictation grading."
+    }
+  ]
+}
