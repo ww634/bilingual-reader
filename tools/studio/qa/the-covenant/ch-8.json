@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-8",
+  "chapter_sha256": "f362c64cb308b1ac3a69426b099466f64249bfa18d7b63d091529223b46674b3",
+  "catalog_sha256": "aff806222ef368041cc5114e139ada5544a6c155840b77fe1058130d41ea15d3",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-10T00:27:54.202Z",
+  "review": {
+    "editorial": "Reread the Chinese separately after drafting and revised scene transitions, the staging of physical actions and the rhythm of dialogue.",
+    "continuity_or_facts": "Checked the opening against the preceding ending, tracked location and custody through the scene changes, and distinguished firsthand observations from reports.",
+    "english_alignment": "Checked clause-local English, contextual pinyin and punctuation. Exercised cross-clause saving, dictation grading and a context word lookup in the reader."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-beginning.png",
+      "sha256": "9641c9e0432924749810a69ad6f8f088bec6fbcdd0669294a13a51965289f7a0",
+      "notes": "Opening pinyin and English remain legible in the mobile reader after following Read next."
+    },
+    {
+      "section": "middle",
+      "pair": 63,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-middle.png",
+      "sha256": "5f265f25e3f21b88746e8ed813532a86311edf7e34106493b7762ffc6fc26ee2",
+      "notes": "Chinese text and its English guide retain visible separation and punctuation through wrapped lines."
+    },
+    {
+      "section": "end",
+      "pair": 125,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-end.png",
+      "sha256": "6d9ee4063387f8f9ac3f2bed40ea4d4f13914f57e73a5f5b44a6c7497b8d593e",
+      "notes": "The closing lines and paired English retain their punctuation in character mode."
+    },
+    {
+      "section": "extra",
+      "pair": 63,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-desktop.png",
+      "sha256": "17b9bde6c283ae3f0bec0d3923f5969c3c841e52691397c234140ad9070bcd38",
+      "notes": "The desktop column preserves tone marks and paired English across wrapped lines."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-word.png",
+      "sha256": "e8c58c93bcbae66c5f84837daeb084faf7bb02e5f4ac570d8f5bdebfd876032b",
+      "notes": "The tapped word opens its Chinese form, English gloss and local context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-8-selection.png",
+      "sha256": "998c16f4234b552bddc8fcdfe48e3217194c34ef91b23e5d64016bf7599721b8",
+      "notes": "Saving across two opening pairs preserves the whole sentence and corresponding English. The saved text passes dictation grading."
+    }
+  ]
+}

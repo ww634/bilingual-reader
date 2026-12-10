@@ -121,8 +121,16 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
-      for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请|签字|给你带话|亲手把环)/g)) syllables[m.index] = obligationSyllable;
-      for (const m of run.matchAll(/离得远|笑得咳嗽|黄得发亮|走得快|隔得太近|(?<=才)看得见|看得出|看得比看/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/得(?=走了|看你说|看什么东西|写申请|签字|给你带话|亲手把环|把屏幕)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/离得远|笑得咳嗽|黄得发亮|走得快|隔得太近|(?<=才)看得见|看得出|看得比看|住得近|硬得能立|端得更歪|起得来吗/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/(?:拿|隔)着(?=手机|手套)/g)) syllables[m.index + 1] = aspectSyllable;
+      for (const m of run.matchAll(/找着了盖子/g)) syllables[m.index + 1] = pinyin("着火", { type: "array", toneType: "symbol" })[0];
+      for (const m of run.matchAll(/勒(?=手)/g)) syllables[m.index] = cinchSyllable;
+      for (const m of run.matchAll(/褪(?=下来)/g)) {
+        const fadeSyllable = pinyin("褪色", { type: "array", toneType: "symbol" })[0];
+        syllables[m.index] = pinyin("褪", { type: "array", toneType: "symbol", multiple: true })
+          .find(syllable => syllable !== fadeSyllable) ?? syllables[m.index];
+      }
       for (const m of run.matchAll(/只(?=拿环|用普通工人|托一下|拿那个环|用指腹|认得旁边|留在我这儿)/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/(?<=把手机)还(?=给)/g)) syllables[m.index] = returnSyllable;
       for (const m of run.matchAll(/数(?=都没数清|清就放|到[二三])/g)) syllables[m.index] = countSyllable;
