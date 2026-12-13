@@ -121,6 +121,12 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
+      for (const m of run.matchAll(/听得见|捏得发软/g)) syllables[m.index + 1] = complementSyllable;
+      for (const m of run.matchAll(/得(?=装走|我跟着去点)/g)) syllables[m.index] = obligationSyllable;
+      for (const m of run.matchAll(/只数箱子/g)) {
+        syllables[m.index] = onlySyllable;
+        syllables[m.index + 1] = countSyllable;
+      }
       for (const m of run.matchAll(/只(?=拍了一截|照这一根)/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/得(?=看过才知道|回来开门)/g)) syllables[m.index] = obligationSyllable;
       for (const m of run.matchAll(/细得多/g)) syllables[m.index + 1] = complementSyllable;
