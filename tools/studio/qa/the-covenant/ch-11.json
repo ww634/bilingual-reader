@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-11",
+  "chapter_sha256": "f80ce27581e9ef13bb43630921b264ff01da7bb3c24b6f47e920a0f55547e865",
+  "catalog_sha256": "c3618416382cd3770a51fd3a133e41ce8ca928948cd28c6e859302a8f8df66c0",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-13T12:09:29.408Z",
+  "review": {
+    "editorial": "Reread the draft independently and revised physical staging, neighborhood detail, and the consequences of the closing decisions.",
+    "continuity_or_facts": "Checked the immediate handoff, custody of documents and keys, and distinctions among visible, remembered, and reported information.",
+    "english_alignment": "Checked clause-local English spans, contextual pronunciation, and the Chinese text used by Listen. Verified word lookup, cross-clause sentence saving, and dictation grading."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-beginning.png",
+      "sha256": "768d4153c7cb2d7cdde02b4c3a4f9f5eb7947749502445e8c1b8596bafdf89f3",
+      "notes": "Opening pinyin, tones and the English guide remain legible through the first several wrapped lines."
+    },
+    {
+      "section": "middle",
+      "pair": 65,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-middle.png",
+      "sha256": "9bdc3c873cdae9199e8ce123fa2b223fad2ebc2d47ea3cae1ec00fefb42a2ba3",
+      "notes": "Mobile character mode preserves the English guides and punctuation through narration and the switch to dialogue."
+    },
+    {
+      "section": "end",
+      "pair": 130,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-end.png",
+      "sha256": "f93145191e58e0ea5341e5de6200cddcbff169bab2e4f059e74b59afd180d9e9",
+      "notes": "The last sentence can be read in full in both Chinese and its paired English, including its closing punctuation."
+    },
+    {
+      "section": "extra",
+      "pair": 65,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-desktop.png",
+      "sha256": "ae057595b5beb962b2db68db8632eaa0e7f2f36230b5a3daaf0bc1390c67f9d6",
+      "notes": "Desktop pinyin and English are both visible and aligned in the central column."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-word.png",
+      "sha256": "5dc342a0eee2dc85d59c429d5b12814495648c1c16517b2e8d801c62bdeaff1a",
+      "notes": "The tapped word shows the expected character, pinyin, English meaning and sample context."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-11-selection.png",
+      "sha256": "293d2ea8c86f36e561b903e4be5d078379d10895bc786f586a73ff51943e34f0",
+      "notes": "Saving from an opening word retains both clauses as one sentence, with its complete English and a passing dictation grade."
+    }
+  ]
+}
