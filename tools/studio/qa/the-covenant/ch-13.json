@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-13",
+  "chapter_sha256": "77d026a3cb19e495a0bc594e8111bf45317ade4f4a76d04f0f2798477ad68026",
+  "catalog_sha256": "d5f6ba5daf39ec2069767e40b9acbc7e1552336a866256047b3f12e164b0e2a4",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-13T21:17:13.004Z",
+  "review": {
+    "editorial": "Reread the draft separately. Revised the movement of people and objects and checked that recurring details support the current scene.",
+    "continuity_or_facts": "Checked the direct chapter transition, the staging around the doorway, and what the viewpoint character observes versus what is reported.",
+    "english_alignment": "Checked clause-local English, contextual pinyin and the Chinese units used in Listen. Verified word lookup, cross-clause saving and dictation grading."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-beginning.png",
+      "sha256": "7d12009478eb8b92f5598cc2208babb5a159d07b87fafbcd7160c1b7f78008a9",
+      "notes": "The mobile opening keeps tone marks and paired English visible through the first wrapped lines."
+    },
+    {
+      "section": "middle",
+      "pair": 54,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-middle.png",
+      "sha256": "b4eb7903e7fa620bc490627acbcb8b9dd28702a1ff913b6dfbc89ab663c13acf",
+      "notes": "The mobile middle shows dialogue and narration with their corresponding English and punctuation."
+    },
+    {
+      "section": "end",
+      "pair": 107,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-end.png",
+      "sha256": "6d3e99302090ff91ae0a6f0c24b6dd5b4adfe365b5a5d0df4d9d48c9acabcc6f",
+      "notes": "The final wrapped fragment is present in both Chinese and English, with the closing punctuation."
+    },
+    {
+      "section": "extra",
+      "pair": 54,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-desktop.png",
+      "sha256": "86ddf132788c3f7d2b3136a70f2672bf66a404429efddc1db73477e302e73bb9",
+      "notes": "The desktop column keeps pinyin and English aligned through the dialogue."
+    },
+    {
+      "section": "extra",
+      "pair": 2,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-word.png",
+      "sha256": "8d4d824741a6bf6f2c89bd2adf0e860afec32296e669af69c5c6a5fc3de03cfa",
+      "notes": "Tapping a word shows the corresponding Chinese, pinyin, English and local context."
+    },
+    {
+      "section": "extra",
+      "pair": 2,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-selection.png",
+      "sha256": "d3dbcdb3d79ffe4ba987aa175eecf99eba56e487532c656428a985a8d36248e4",
+      "notes": "Saving from the opening word retains the full three-clause sentence and matching English. The recorded sentence passes dictation grading."
+    },
+    {
+      "section": "extra",
+      "pair": 106,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-13-closing-context.png",
+      "sha256": "de548b91a460ed1f3f8fb7ee72f63b7063d96df3804ddf59dfdbeb46a317e6fe",
+      "notes": "The preceding page shows the start of the final sentence, making the page break and its continuation verifiable."
+    }
+  ]
+}
