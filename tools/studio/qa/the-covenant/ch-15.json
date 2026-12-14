@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-15",
+  "chapter_sha256": "9fcc90cf54afc80169ac90c594154f4712e46c28754b2b1e4ce286e768241d8c",
+  "catalog_sha256": "56de2deace444ca5a7045cc007cd5c12b082cc9605afa9966b034f09d486fc21",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-14T12:52:26.557Z",
+  "review": {
+    "editorial": "Reread the draft separately and revised the exchange, physical staging and distinctions in what each person says, sees and chooses to share.",
+    "continuity_or_facts": "Checked the opening handoff and the order of actions. Tracked what the viewpoint character sees firsthand and what another character reports.",
+    "english_alignment": "Checked clause-local glosses, contextual pinyin, and the text used by Listen. Exercised word lookup and verified multi-clause sentence saving and dictation grading."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-beginning.png",
+      "sha256": "d71b910e1b560d497e1e717e7b989aa2f9b00feaa1a0518bee0cbd79f60cadd1",
+      "notes": "Opening pinyin retains tone marks and paired English through mobile line wraps."
+    },
+    {
+      "section": "middle",
+      "pair": 49,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-middle.png",
+      "sha256": "bcf5274af9fba751cd19760902249b973372f7fdfc226dd82d1c15638dc5274c",
+      "notes": "The mobile middle keeps Chinese dialogue and narration readable with their paired English."
+    },
+    {
+      "section": "end",
+      "pair": 97,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-end.png",
+      "sha256": "9ded4cd1eca6bb897e8d489c608328ef14fb5d17b72900e3586f889179b8bdd3",
+      "notes": "The final line of dialogue and its paired English remain visible with their punctuation."
+    },
+    {
+      "section": "extra",
+      "pair": 49,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-desktop.png",
+      "sha256": "6c0eaf2a78867840e25884017c85be152f4bc60dfd136711fee2a95c8ca14349",
+      "notes": "The desktop reading column shows the corresponding pinyin and English together."
+    },
+    {
+      "section": "extra",
+      "pair": 4,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-word.png",
+      "sha256": "1a06bf241e0d187b749ddefbbefff1b8d4c96f7f266a84a63b8779ee79738fbc",
+      "notes": "The opening lookup displays the expected Chinese form, pinyin, English and local context."
+    },
+    {
+      "section": "extra",
+      "pair": 4,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-15-selection.png",
+      "sha256": "2357c05e0bf7843e6337936dcee2f9b66923a42fc955a2f208b3405cfe303f7c",
+      "notes": "Saving the selection retains both clauses of the sentence with their English. The saved item passes dictation grading."
+    }
+  ]
+}
