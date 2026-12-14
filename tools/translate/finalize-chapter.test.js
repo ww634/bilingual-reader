@@ -910,6 +910,9 @@ test('context distinguishes obligation, description, and restriction', () => {
   assert.equal(reading('何九只给他看最下面一行', '只'), 'zhǐ');
   assert.equal(reading('哪条线都看得清', '得'), 'de');
   assert.equal(reading('图上只拍进半面箱壁', '只'), 'zhǐ');
+  assert.equal(reading('他只瞥见有个名字', '只'), 'zhǐ');
+  assert.equal(reading('底板上的字挨得紧', '得'), 'de');
+  assert.equal(reading('林迟看着床上的工牌', '着'), 'zhe');
 });
 
 test('blocking dialogue keeps complements from broad obligation contexts',()=>{
