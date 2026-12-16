@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "book_id": "the-covenant",
+  "chapter_id": "ch-19",
+  "chapter_sha256": "649913e0a154837d355a2e4b37a177e5915495a5fa5a89336c7fa0e7bc2f22db",
+  "catalog_sha256": "65fa914901644ee73ec09ceeb63472cc5aba3acb414a8b2e5ed3ab60ad321430",
+  "renderer_sha256": "ef460d064e2d0eb4ee1e604c40595e5cb753b4ffe3147f67cf8d3ceceb2ec814",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-12-16T16:53:26.892Z",
+  "review": {
+    "editorial": "Revised the handling sequence for clear cause and effect, tightened the dialogue and checked that the last exchange follows naturally from the scene.",
+    "continuity_or_facts": "Checked the opening against the preceding ending and cross-checked the sequence, item custody, and what is observed versus reported.",
+    "english_alignment": "Read all 78 clause glosses against the Chinese, revised literal English phrasing, and checked contextual pinyin, word lookup and saved-sentence grouping in the reader."
+  },
+  "warning_resolutions": {},
+  "samples": [
+    {
+      "section": "beginning",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-beginning.png",
+      "sha256": "4ff38fbc02069e2fee18e711fb3b39f9ce5ccea6ec635f5155722419d9c1bfae",
+      "notes": "Opening pinyin and English remained readable on the phone. Resume downloaded the chapter and Read next opened it from Chapter 18."
+    },
+    {
+      "section": "middle",
+      "pair": 39,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-middle.png",
+      "sha256": "369b652c4294c77173bed11e76ea4bef971829423b00f43f88c651f4ec856f5d",
+      "notes": "The Chinese and colour-linked English fit the viewport. Punctuation and the mid-scene sequence were readable across the wrapped lines."
+    },
+    {
+      "section": "end",
+      "pair": 78,
+      "mode": "characters",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-end.png",
+      "sha256": "f841d2d659c335cea92703e9a62f69c62c061f6f6642d343422f22f3e28a8b22",
+      "notes": "The closing exchange was visible in full with its English guide. The final line fit without clipping."
+    },
+    {
+      "section": "extra",
+      "pair": 39,
+      "mode": "pinyin",
+      "width": 1100,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-desktop.png",
+      "sha256": "796590c8ce84592fd587a2239870f48a90b5515b9892d7ebdd1402123cafa7bc",
+      "notes": "The desktop reading column and linked English fit. Adjacent dialogue quote marks can land together at a pinyin line break."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-word.png",
+      "sha256": "3400ab0ff77d21d0daea15301fc962dc6518e13970fef76a5f52ab1f1fb9b1a8",
+      "notes": "Tap opened the matching pinyin, Hanzi and English entry in the vocabulary popover."
+    },
+    {
+      "section": "extra",
+      "pair": 1,
+      "mode": "pinyin",
+      "width": 390,
+      "path": "tools/studio/qa/evidence/the-covenant/ch-19-selection.png",
+      "sha256": "62911db80e5e6e66aa7ec6fda2f282e67312d15896757ac2361cecb3f08ca333",
+      "notes": "Long-press selection saved both opening clauses as a single sentence. The stored English matched and the dictated Hanzi graded correctly."
+    }
+  ]
+}
