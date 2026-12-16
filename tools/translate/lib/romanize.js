@@ -121,6 +121,10 @@ export function romanizeWithMap(text) {
       const run = srcChars.slice(i, j).join("");
       const syllables = pinyin(run, { toneType: "symbol", type: "array", nonZh: "consecutive" });
       // Resolve polyphones where the sentence makes their grammatical role clear.
+      for (const m of run.matchAll(/绳不用还$/g)) syllables[m.index + 3] = returnSyllable;
+      for (const m of run.matchAll(/卡(?=在窗框里)/g)) {
+        syllables[m.index] = pinyin("卡", { type: "array", toneType: "symbol", multiple: true }).find(reading => reading === "qiǎ") ?? syllables[m.index];
+      }
       for (const m of run.matchAll(/只(?=瞥见)/g)) syllables[m.index] = onlySyllable;
       for (const m of run.matchAll(/挨得紧/g)) syllables[m.index + 1] = complementSyllable;
       for (const m of run.matchAll(/看着(?=床上的工牌)/g)) syllables[m.index + 1] = aspectSyllable;
